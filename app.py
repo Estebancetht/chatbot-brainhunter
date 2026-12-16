@@ -505,15 +505,19 @@ Importante: usa la palabra "video" en lugar de "curso". Sé conciso y útil."""
                         "Content-Type": "application/json"
                     },
                     json={
-                        "model": "llama-3.3-70b-versatile",
+                        "model": "openai/gpt-oss-120b",
                         "messages": [{"role": "user", "content": prompt}],
                         "max_tokens": 1024
                     },
                     timeout=30
                 )
-                texto_respuesta = respuesta.json()["choices"][0]["message"]["content"]
-            except Exception:
-                texto_respuesta = "⚠️ No se pudo conectar con el modelo de IA."
+                datos_resp = respuesta.json()
+                if "choices" in datos_resp:
+                    texto_respuesta = datos_resp["choices"][0]["message"]["content"]
+                else:
+                    texto_respuesta = f"⚠️ Error de Groq: {datos_resp.get('error', {}).get('message', datos_resp)}"
+            except Exception as e:
+                texto_respuesta = f"⚠️ Error de conexión: {e}"
 
             st.markdown(texto_respuesta)
 
@@ -539,3 +543,4 @@ Importante: usa la palabra "video" en lugar de "curso". Sé conciso y útil."""
             "rol": "assistant",
             "contenido": texto_respuesta + refs_html
         })
+        
