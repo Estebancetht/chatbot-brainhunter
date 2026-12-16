@@ -1,7 +1,9 @@
 import streamlit as st
 import requests
-from qdrant_client import QdrantClient
-from qdrant_client.models import NamedVector
+import os
+import glob
+import json
+import unicodedata
 
 st.set_page_config(
     page_title="Brain Hunter · Asistente de Capacitación",
@@ -10,32 +12,8 @@ st.set_page_config(
 )
 
 # ── CREDENCIALES ─────────────────────────────────────────
-import os
-GROQ_API_KEY   = os.environ.get("GROQ_API_KEY")
-QDRANT_URL     = os.environ.get("QDRANT_URL")
-QDRANT_API_KEY = os.environ.get("QDRANT_API_KEY")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 # ─────────────────────────────────────────────────────────
-
-def get_embedding(texto):
-    """Obtiene embedding usando la API de Groq"""
-    respuesta = requests.post(
-        "https://api.groq.com/openai/v1/embeddings",
-        headers={
-            "Authorization": f"Bearer {GROQ_API_KEY}",
-            "Content-Type": "application/json"
-        },
-        json={
-            "model": "llama-3.3-70b-versatile",
-            "input": texto
-        },
-        timeout=30
-    )
-    # Si Groq no soporta embeddings, usar vector de zeros como fallback
-    try:
-        return respuesta.json()["data"][0]["embedding"]
-    except:
-        # Fallback: usar búsqueda por texto simple en Qdrant
-        return None
 
 if "modo_oscuro" not in st.session_state:
     st.session_state.modo_oscuro = True
@@ -400,12 +378,30 @@ hr {{
 </style>
 """, unsafe_allow_html=True)
 
-# ── BASE DE DATOS ────────────────────────────────────────
-@st.cache_resource
-def cargar_cliente():
-    return QdrantClient(url=QDRANT_URL, api_key=QDRANT_API_KEY)
+# ── CARGA DE DATOS DESDE CARPETA TRANSCRIPCIONES ─────────
+@st.cache_data
+def cargar_fragmentos():
+    fragmentos = []
+    carpeta_base = os.path.dirname(os.path.abspath(__file__))
+    ruta_json = os.path.join(carpeta_base, "transcripciones", "*.json")
 
-qdrant = cargar_cliente()
+    for ruta in sorted(glob.glob(ruta_json)):
+        try:
+            with open(ruta, "r", encoding="utf-8") as f:
+                datos = json.load(f)
+                if isinstance(datos, list):
+                    for item in datos:
+                        if isinstance(item, dict) and "texto" in item:
+                            fragmentos.append(item)
+        except Exception:
+            continue
+    return fragmentos
+
+fragmentos_videos = cargar_fragmentos()
+
+def normalizar(texto):
+    texto = unicodedata.normalize("NFD", texto.lower())
+    return "".join(c for c in texto if unicodedata.category(c) != "Mn")
 
 # ── SWITCH MODO ──────────────────────────────────────────
 col1, col2, col3 = st.columns([1, 1, 0.4])
@@ -453,13 +449,31 @@ if pregunta:
     with st.chat_message("assistant"):
         with st.spinner("Buscando en los videos..."):
 
-            # Buscar usando scroll + filtro por texto en Qdrant
-            resultados_scroll, _ = qdrant.scroll(
-                collection_name="videos_empresa",
-                limit=200,
-                with_payload=True,
-                with_vectors=False
-            )
+            stopwords = {"como", "que", "cual", "donde", "para", "los", "las", "del", "una", "uno", "con", "por", "son", "esta"}
+            palabras = [p for p in normalizar(pregunta).split() if len(p) > 2 and p not in stopwords]
+
+            scored = []
+            for idx, meta in enumerate(fragmentos_videos):
+                texto_norm = normalizar(f"{meta.get('video', '')} {meta.get('texto', '')}")
+                score = sum(1 for p in palabras if p in texto_norm)
+                if score > 0:
+                    scored.append((score, idx))
+
+            scored.sort(key=lambda x: x[0], reverse=True)
+
+            # Tomar los 4 mejores fragmentos y unir el siguiente para dar contexto completo
+            top_resultados = []
+            indices_usados = set()
+            for _, idx in scored[:4]:
+                if idx not in indices_usados:
+                    indices_usados.add(idx)
+                    item = dict(fragmentos_videos[idx])
+                    if idx + 1 < len(fragmentos_videos) and fragmentos_videos[idx + 1].get("video") == item.get("video"):
+                        item["texto"] = f"{item.get('texto', '')} {fragmentos_videos[idx + 1].get('texto', '')}"
+                    top_resultados.append(item)
+
+            if not top_resultados:
+                top_resultados = fragmentos_videos[:4]
 
             # Filtrar por palabras clave de la pregunta
             palabras = pregunta.lower().split()
@@ -479,9 +493,9 @@ if pregunta:
 
             contexto = ""
             fuentes = []
-            for r in top_resultados:
-                meta = r.payload
-                contexto += f"- Video: '{meta.get('video','')}', Minuto: {meta.get('timestamp','')}, Contenido: {meta.get('texto','')}\n"
+            for meta in top_resultados:
+                minuto = meta.get("timestamp_str") or meta.get("timestamp", "")
+                contexto += f"- Video: '{meta.get('video','')}', Minuto: {minuto}, Contenido: {meta.get('texto','')}\n"
                 fuentes.append(meta)
 
             prompt = f"""Eres un asistente de capacitación empresarial de Brain Hunter.
@@ -522,14 +536,15 @@ Importante: usa la palabra "video" en lugar de "curso". Sé conciso y útil."""
             vistos = set()
             refs_html = '<div class="bh-refs-title">📍 Ir directamente al video</div>'
             for f in fuentes[:3]:
-                key = f"{f.get('video','')}_{f.get('timestamp','')}"
+                minuto = f.get("timestamp_str") or f.get("timestamp", "")
+                key = f"{f.get('video','')}_{minuto}"
                 if key not in vistos:
                     vistos.add(key)
-                    nombre = f.get('video','').replace('_', ' ')
+                    nombre = f.get('video', '').replace('_', ' ')
                     refs_html += f"""<div class="bh-ref">
   <div class="bh-ref-info">
     <span class="bh-ref-name">{nombre}</span>
-    <span class="bh-ref-time">⏱ Minuto {f.get('timestamp','')}</span>
+    <span class="bh-ref-time">⏱ Minuto {minuto}</span>
   </div>
   <a href="{f.get('url_directa','')}" target="_blank" class="bh-ref-link">Abrir video →</a>
 </div>"""
