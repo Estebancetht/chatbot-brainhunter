@@ -475,22 +475,6 @@ if pregunta:
             if not top_resultados:
                 top_resultados = fragmentos_videos[:4]
 
-            # Filtrar por palabras clave de la pregunta
-            palabras = pregunta.lower().split()
-            scored = []
-            for punto in resultados_scroll:
-                texto = punto.payload.get("texto", "").lower()
-                score = sum(1 for p in palabras if p in texto)
-                if score > 0:
-                    scored.append((score, punto))
-
-            scored.sort(key=lambda x: x[0], reverse=True)
-            top_resultados = [p for _, p in scored[:4]]
-
-            # Si no hay resultados con keywords, tomar los primeros
-            if not top_resultados:
-                top_resultados = resultados_scroll[:4]
-
             contexto = ""
             fuentes = []
             for meta in top_resultados:
