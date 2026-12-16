@@ -1,0 +1,258 @@
+[
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 0.0,
+    "timestamp_str": "0:00",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=0s",
+    "texto": "En este video vamos a trabajar lo que son las localizaciones y dio las localizaciones de"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 22.12,
+    "timestamp_str": "0:22",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=22s",
+    "texto": "la plataforma. Entonces para ello vamos a comenzar con los labels. Que es un label? Es una palabra"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 37.92,
+    "timestamp_str": "0:37",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=37s",
+    "texto": "que se identifica una palabra o frase que se identifica en la plataforma. Entonces de que se compone"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 49.0,
+    "timestamp_str": "0:49",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=49s",
+    "texto": "un label, se compone. Entonces se compone de una palabra clave, de una referencia,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 66.68,
+    "timestamp_str": "1:06",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=66s",
+    "texto": "de una referencia de lenguaje, cuál es el máximo de ese que puede tener ese máximo de textos que"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 76.36,
+    "timestamp_str": "1:16",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=76s",
+    "texto": "puede tener ese label. Entonces si le vamos a crear, él no va a solicitar un nombre del label,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 85.72,
+    "timestamp_str": "1:25",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=85s",
+    "texto": "una referencia, un máximo y a que el modelo pertenece, a que el modelo pertenece,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 94.6,
+    "timestamp_str": "1:34",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=94s",
+    "texto": "ese es el label. Esa distribución del modelo lo hacemos porque las localizaciones cuando arranca"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 101.6,
+    "timestamp_str": "1:41",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=101s",
+    "texto": "la aplicación o cuando se consulta la aplicación, la alternator se cargan, se cargan las localizaciones."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 109.36,
+    "timestamp_str": "1:49",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=109s",
+    "texto": "Entonces nosotros como ya se ha mencionado tenemos cuatro aplicaciones básicas que son el"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 118.2,
+    "timestamp_str": "1:58",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=118s",
+    "texto": "Baque, el cor, el microcity reportes. Entonces si yo estoy en el Baque, solamente debería"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 129.12,
+    "timestamp_str": "2:09",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=129s",
+    "texto": "cargarme los labels que por después de nada Baque. Es decir, cuadrar un ejemplo, si tenemos 5.000"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 135.52,
+    "timestamp_str": "2:15",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=135s",
+    "texto": "labels en todas nuestras aplicaciones y el Baque tiene 2.000 labels, solamente me cargaría"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 146.96,
+    "timestamp_str": "2:26",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=146s",
+    "texto": "los 2.000 labels, corresponde a esa, a esa, a esa, a esa funciona no, a esa aplicación como tal."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 157.32,
+    "timestamp_str": "2:37",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=157s",
+    "texto": "Entonces los catálogos también se manejan a través del label, bolita, demuestro como, pero no"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 164.44,
+    "timestamp_str": "2:44",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=164s",
+    "texto": "se, no se comportan de la misma manera como estamos viendo bien toca, pero es necesario que"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 171.48,
+    "timestamp_str": "2:51",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=171s",
+    "texto": "me, que esto es remarque como, como funciona. Entonces manejamos también un estándar"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 182.0,
+    "timestamp_str": "3:02",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=182s",
+    "texto": "para el nombre de los labels, entonces un maig, para saber lo que estamos parado, el"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 187.54,
+    "timestamp_str": "3:07",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=187s",
+    "texto": "módulo, la página, a que hace referencia a una página, la funcionalidad como tal, la"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 195.06,
+    "timestamp_str": "3:15",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=195s",
+    "texto": "sub-funcionalidad y si lo que estoy haciendo va a ir informativo y al final como el título"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 202.86,
+    "timestamp_str": "3:22",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=202s",
+    "texto": "que corresponde a esa persona, es decir que este label, lo que nos quiere decir que es crear una"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 209.78,
+    "timestamp_str": "3:29",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=209s",
+    "texto": "nueva, una nueva exportación, por ejemplo, miremos otro, otro label."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 216.58,
+    "timestamp_str": "3:36",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=216s",
+    "texto": "Ahí alcanzan a ver, para para la para la Inteligencia, lubricamos m, despersos, que"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 242.02,
+    "timestamp_str": "4:02",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=242s",
+    "texto": "es el módulo de personas, p, dentro de perso, pool, resul, cuestionario, es como la funcionalidad,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 255.18,
+    "timestamp_str": "4:15",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=255s",
+    "texto": "la sub-funcionalidad donde lo vamos a encontrar y por último la palabra. Todos los labels los manejamos"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 261.58,
+    "timestamp_str": "4:21",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=261s",
+    "texto": "en inglés y pero la palabra de referencia si las trabajamos en español. Entonces todos los"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 267.58,
+    "timestamp_str": "4:27",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=267s",
+    "texto": "labels lo vamos a encontrar en modo en el labels llamado inglés pero la referencia como es nuestro"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 277.7,
+    "timestamp_str": "4:37",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=277s",
+    "texto": "lenguaje de negocio va a ser en español. No cuimos tan muy sioso al momento de crear el tamaño"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 284.18,
+    "timestamp_str": "4:44",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=284s",
+    "texto": "de los, el tamaño máximo de cada label por defecto van a encontrar que casi todo está"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 290.7,
+    "timestamp_str": "4:50",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=290s",
+    "texto": "en en 2008 caracteres. Entonces eso es un label en nuestra, eso es un label en nuestra plataforma."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 310.14,
+    "timestamp_str": "5:10",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=310s",
+    "texto": "Si tienen alguna pregunta acerca de los labels."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Localizaciones",
+    "url": "https://youtu.be/UxJaTqmmBGw",
+    "timestamp_seg": 312.26,
+    "timestamp_str": "5:12",
+    "url_directa": "https://youtu.be/UxJaTqmmBGw?t=312s",
+    "texto": "Yo no tengo preguntas que es muy sencillo, es muy sencillo."
+  }
+]

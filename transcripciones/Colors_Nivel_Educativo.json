@@ -1,0 +1,162 @@
+[
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 0.0,
+    "timestamp_str": "0:00",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=0s",
+    "texto": "En este vídeo vamos a ver cómo funciona los niveles educativos."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 16.0,
+    "timestamp_str": "0:16",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=16s",
+    "texto": "El nivel educativo por cada país funciona una manera diferente."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 26.0,
+    "timestamp_str": "0:26",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=26s",
+    "texto": "El negocio solicito que se pude traducir por país, porque no es lo mismo como se llama."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 34.0,
+    "timestamp_str": "0:34",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=34s",
+    "texto": "Por ejemplo, en Colombia trabajamos seis niveles y por cada nivel tenemos un nombre."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 50.0,
+    "timestamp_str": "0:50",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=50s",
+    "texto": "Entonces, en nivel 1 se llama primaria para Colombia, el nivel 5 universitario y el 6º grado."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 58.0,
+    "timestamp_str": "0:58",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=58s",
+    "texto": "Pero si revisamos en México, el nivel 1 es educación primaria y el nivel 5 es educación superior."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 70.0,
+    "timestamp_str": "1:10",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=70s",
+    "texto": "No se pueden agregar más niveles por funcionalidad y ya se tendrán que agregar a hacer un ajuste al código, porque se definen lo que en máximo son seis niveles."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 84.0,
+    "timestamp_str": "1:24",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=84s",
+    "texto": "Lo que sí se puede dejar habilitar o desabilitar el nivel y solamente se demostrarían en dado el caso del país los niveles habilitados."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 98.0,
+    "timestamp_str": "1:38",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=98s",
+    "texto": "Es muy básico esta funcionalidad como tal. Tenemos los países que existen en nuestra base de datos y por misión los países que no están traducidos."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 124.0,
+    "timestamp_str": "2:04",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=124s",
+    "texto": "Le colocamos nivel 1, nivel 2, nivel 3 en idioma inglés, así quedaron configurados de portefecho."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 140.0,
+    "timestamp_str": "2:20",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=140s",
+    "texto": "Si buscamos esto en idiomas, vamos a mirar la carrera."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 152.0,
+    "timestamp_str": "2:32",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=152s",
+    "texto": "Veamos que en realidad esto es un label."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 164.0,
+    "timestamp_str": "2:44",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=164s",
+    "texto": "Pero que ya depende no del idioma sino que depende del país en el que estemos al cual pertenezca."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 176.0,
+    "timestamp_str": "2:56",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=176s",
+    "texto": "Por eso se hizo, el negocio se le dito que decía de una manera aparte."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 184.0,
+    "timestamp_str": "3:04",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=184s",
+    "texto": "Se trabajan estas palabras con nibus pero la traducción se toma dependiendo de cada país."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 194.0,
+    "timestamp_str": "3:14",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=194s",
+    "texto": "No del idioma sino dependiendo del país."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 199.0,
+    "timestamp_str": "3:19",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=199s",
+    "texto": "Obviamente dependiendo del sitio estoy en inglés aquí medio así el nivel 1 pero la traducción ya correspondería al país en que este es complicado."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 212.0,
+    "timestamp_str": "3:32",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=212s",
+    "texto": "Eso es todo lo que debemos saber de nivel educativo en su parte funcional."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 218.0,
+    "timestamp_str": "3:38",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=218s",
+    "texto": "Si queremos editarlo nos vamos a mostrar un nombre de esa traducción y una descripción en el caso de que la quiera montarlo."
+  },
+  {
+    "video": "Colors_Nivel_Educativo",
+    "url": "https://youtu.be/GHgxr1vQkWM",
+    "timestamp_seg": 231.0,
+    "timestamp_str": "3:51",
+    "url_directa": "https://youtu.be/GHgxr1vQkWM?t=231s",
+    "texto": "Y listo eso es todo."
+  }
+]

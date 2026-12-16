@@ -1,0 +1,986 @@
+[
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 0.0,
+    "timestamp_str": "0:00",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=0s",
+    "texto": "Para realizar el carga de talento dentro del modelo administrativo, lo primero que"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 7.64,
+    "timestamp_str": "0:07",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=7s",
+    "texto": "hay que hacer es tener los acuerdos aprobados por el cliente."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 10.56,
+    "timestamp_str": "0:10",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=10s",
+    "texto": "¿Dónde no se parece la cantidad de talento suelta al cliente?"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 20.64,
+    "timestamp_str": "0:20",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=20s",
+    "texto": "Una vez se tiene aprobado el acuerdo, entramos directamente al cliente."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 27.72,
+    "timestamp_str": "0:27",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=27s",
+    "texto": "Vamos a tomar pensas, como ejemplo, y dentro de FEMSA vamos a buscar la parte de talento,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 38.12,
+    "timestamp_str": "0:38",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=38s",
+    "texto": "del modelo donde dice talento."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 40.8,
+    "timestamp_str": "0:40",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=40s",
+    "texto": "Aquí vamos a encontrar que tiene este cliente y a la parte derecha vamos a encontrar como"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 46.88,
+    "timestamp_str": "0:46",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=46s",
+    "texto": "asignar y eliminar y realizar transferencias. También tiene uno de los partencis."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 53.16,
+    "timestamp_str": "0:53",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=53s",
+    "texto": "La parte histórico, que es donde genera todo lo que ha venido haciendo ese cliente,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 58.4,
+    "timestamp_str": "0:58",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=58s",
+    "texto": "dentro de su plataforma, las transferencias que es cuando se trasfiere dentro de los mismos"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 63.72,
+    "timestamp_str": "1:03",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=63s",
+    "texto": "usuarios, el saldo, que es como una parte donde está consolidado por usuario, cuánto"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 69.16,
+    "timestamp_str": "1:09",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=69s",
+    "texto": "está lento se tiene cada uno y un consolidado que aparece por tipos de transacción."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 74.64,
+    "timestamp_str": "1:14",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=74s",
+    "texto": "Cada uno de estos tabs tiene para realizar filtros de fechas de inicio con usuarios"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 80.96,
+    "timestamp_str": "1:20",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=80s",
+    "texto": "o tipos de transacción. Entonces vamos a proceder a cargar los talentos para el usuario"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 86.4,
+    "timestamp_str": "1:26",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=86s",
+    "texto": "FEMSA. Entramos en la parte de asignación, le vamos a dar el valor que esto va de acuerdo"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 93.04,
+    "timestamp_str": "1:33",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=93s",
+    "texto": "al acuerdo de servicio, para este caso digamos que fue, por ejemplo, fueron instalentos,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 99.6,
+    "timestamp_str": "1:39",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=99s",
+    "texto": "digamos que es un cliente al detal, y aquí vamos a decir que usuario tiene. Por defecto"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 106.0,
+    "timestamp_str": "1:46",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=106s",
+    "texto": "siempre lo cargamos en la bolsa general, pero si ya tiene que dar usuarios y de pronto"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 110.64,
+    "timestamp_str": "1:50",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=110s",
+    "texto": "nos dicen a que usuario quieren que los asignemos, los asignamos y asesual. Y colopamos"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 116.24,
+    "timestamp_str": "1:56",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=116s",
+    "texto": "un observación. Entonces podemos colocar que esto es un eno de mejor. Aquí le vamos"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 122.24,
+    "timestamp_str": "2:02",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=122s",
+    "texto": "a dar guardar. El item que ha dicho nada exitosamente, entonces ya vamos a encontrar aquí"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 129.32,
+    "timestamp_str": "2:09",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=129s",
+    "texto": "dentro del saldo en la bolsa general, el cliente posee mil talentos. Si requerimos realizar"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 138.92,
+    "timestamp_str": "2:18",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=138s",
+    "texto": "algún tipo de eliminación de talentos, porque de pronto la compra no fueron mil, sino"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 144.64,
+    "timestamp_str": "2:24",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=144s",
+    "texto": "fueron 10 mil, perdón fueron 800. Entonces vamos a proceder a eliminar talentos, eso lo"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 150.28,
+    "timestamp_str": "2:30",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=150s",
+    "texto": "hacemos en la parte de remover. Entonces aquí nos va a aparecer en este caso bolsa general,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 155.96,
+    "timestamp_str": "2:35",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=155s",
+    "texto": "pero si tuviera más usuarios este cliente aparecerían todos los clientes, él me va a solicitar"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 160.84,
+    "timestamp_str": "2:40",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=160s",
+    "texto": "acá de cual usuario voy a remover y cuánto tengo que remover. Es el ejemplo, vamos a remover"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 165.8,
+    "timestamp_str": "2:45",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=165s",
+    "texto": "200 y podemos colocar algún tipo de observación. Entonces le podemos colocar por error a"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 171.36,
+    "timestamp_str": "2:51",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=171s",
+    "texto": "estar guardar. El me va a mostrar que saldo le quedaría, luego de hacer vista remoción"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 181.48,
+    "timestamp_str": "3:01",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=181s",
+    "texto": "de talentos, le voy a dar guardar y ya me va a quedar aquí en la transacción realizada,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 187.84,
+    "timestamp_str": "3:07",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=187s",
+    "texto": "donde me aparece el día de hoy a las 5 y 37 de la tarde, desconte 200 talentos y después"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 196.2,
+    "timestamp_str": "3:16",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=196s",
+    "texto": "de realizar esta transacción me quedó un saldo de 800 y aparecen las observaciones que"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 201.28,
+    "timestamp_str": "3:21",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=201s",
+    "texto": "no generan. Esto aparece en la pestaña histórica, pero también aquí en la pestaña de saldo"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 207.04,
+    "timestamp_str": "3:27",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=207s",
+    "texto": "podemos ver que ya la bolsa general queda con 800 talentos. En la parte de consolidado,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 214.24,
+    "timestamp_str": "3:34",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=214s",
+    "texto": "nos va a aparecer lo que se hizo como un tipo de transacción que fue una remoción y las"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 218.96,
+    "timestamp_str": "3:38",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=218s",
+    "texto": "invencaciones y un que hicimos y la parte de transacción de transferencias pues no me parece"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 223.6,
+    "timestamp_str": "3:43",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=223s",
+    "texto": "orián nada porque no realizamos ningún tipo de transferencia. Podríamos creáles,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 232.36,
+    "timestamp_str": "3:52",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=232s",
+    "texto": "kesos mamitsos por el behavior immigration, por el poder que lo compartimos ahí Testandole"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 244.2,
+    "timestamp_str": "4:04",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=244s",
+    "texto": "la parte queaurus para que leWearsłumcimas"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 256.48,
+    "timestamp_str": "4:16",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=256s",
+    "texto": "Toronto Corrollidas"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 261.72,
+    "timestamp_str": "4:21",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=261s",
+    "texto": "Bueno, en este momento ya hemos creado unos usuarios para poder hacer la muestra de cómo"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 280.74,
+    "timestamp_str": "4:40",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=280s",
+    "texto": "se realizan las transferencias. Entonces vamos a realizar aquí, vamos a transferir."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 286.8,
+    "timestamp_str": "4:46",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=286s",
+    "texto": "Ya en este momento nos aparecen dos usuarios, Alberto Ventáneo, Jenny. Entonces vamos a tomar aquí"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 294.3,
+    "timestamp_str": "4:54",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=294s",
+    "texto": "nos va a solicitar de qué usuario vamos a transferir. Entonces le vamos a decir que vamos a transferir de"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 298.62,
+    "timestamp_str": "4:58",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=298s",
+    "texto": "bolsa general, alguien nos va a decir cuántos talentos tienen este usuario. Y vamos a decirle que vamos a"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 305.78,
+    "timestamp_str": "5:05",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=305s",
+    "texto": "escoger a Alberto, vamos a escoger a Jenny y les vamos a ver un valor. Vamos a transferir a un"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 311.76,
+    "timestamp_str": "5:11",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=311s",
+    "texto": "cierre, vamos a transferir 200. El me genera aquí que saldo a nosotros a transferir y cuánto"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 319.68,
+    "timestamp_str": "5:19",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=319s",
+    "texto": "le va a quedar acao usual. Entonces aquí podemos colocar una observación y le vamos a"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 328.14,
+    "timestamp_str": "5:28",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=328s",
+    "texto": "abordar. Entonces aquí en la parte de histórico nuevamente nos va a aparecer todas las transferencias"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 335.64,
+    "timestamp_str": "5:35",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=335s",
+    "texto": "que hemos realizado, cuánto transferimos, en qué fecha, en qué hora, cuál fue la observación que"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 341.92,
+    "timestamp_str": "5:41",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=341s",
+    "texto": "colocamos. Y aquí en el saldo ya nos va a aparecer cuánto le quedó acao usual, cuánto está"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 349.72,
+    "timestamp_str": "5:49",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=349s",
+    "texto": "lento le quedaron acao usual. Dentro de la parte de transferencias nos va a aparecer todas las"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 355.52,
+    "timestamp_str": "5:55",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=355s",
+    "texto": "transferencias realizadas y en el consolidado va a aparecer por tipo de transferencias, cuánto"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 362.18,
+    "timestamp_str": "6:02",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=362s",
+    "texto": "el debito, cuánto fue el crédito. Para los clientes que son de plan ilimitado, plan"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 370.02,
+    "timestamp_str": "6:10",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=370s",
+    "texto": "ochenta, plan cinto veinte, estos clientes no requieren tener talentos para poder hacer el"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 374.94,
+    "timestamp_str": "6:14",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=374s",
+    "texto": "consumo. Entonces ellos pueden estar en serio sin necesidad de tener que cargar talentos."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 384.62,
+    "timestamp_str": "6:24",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=384s",
+    "texto": "Para poder realizar el manijo de talentos, la única persona autorizada en la parte"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 390.46,
+    "timestamp_str": "6:30",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=390s",
+    "texto": "de administrativo, el único persona que tiene talentos para poder hacer la asignación de la"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 395.14,
+    "timestamp_str": "6:35",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=395s",
+    "texto": "reunión de cualquier talento tiene permiso solamente el usuario administrativo."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 407.06,
+    "timestamp_str": "6:47",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=407s",
+    "texto": "No, los talentos, los talentos si tienen de acuerdo con el plan, tienen el costo, entonces si el"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 416.46,
+    "timestamp_str": "6:56",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=416s",
+    "texto": "plan dice que una hoja, un reporte consumido de ahí va descontando, de acuerdo al reporte, que"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 424.1,
+    "timestamp_str": "7:04",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=424s",
+    "texto": "genera, y eso va generando el distinto de los talentos, de acuerdo al plan que tenga cada quente."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 440.42,
+    "timestamp_str": "7:20",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=440s",
+    "texto": "Tu plan actual a quien está apartando y si tu plan actual puede invalidar que costo tiene"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 446.22,
+    "timestamp_str": "7:26",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=446s",
+    "texto": "cada hoja que tiene de acuerdo con el plan que tiene San preso. Entonces por ejemplo aquí el costo"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 452.26,
+    "timestamp_str": "7:32",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=452s",
+    "texto": "es serio, donde San pieza empieza a querer generar cualquiera de estas hojas, pues no va a tener ningún"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 457.98,
+    "timestamp_str": "7:37",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=457s",
+    "texto": "tipo de costos, siempre le va a hacer el que el consumo de talentos va a ser ser."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 464.82,
+    "timestamp_str": "7:44",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=464s",
+    "texto": "Entonces vamos a generar a quientes, no, sí, lo bueno."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 470.66,
+    "timestamp_str": "7:50",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=470s",
+    "texto": "Eso, la ELF cervical para mantener como bien vivre."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 479.42,
+    "timestamp_str": "7:59",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=479s",
+    "texto": "Esto es un passionsador para reutilizar todo, para que la reacts va Ausixe."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 488.26,
+    "timestamp_str": "8:08",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=488s",
+    "texto": "Aquí algo turundo para polls."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 491.34,
+    "timestamp_str": "8:11",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=491s",
+    "texto": "¡ аaa, miramos eso!"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 495.22,
+    "timestamp_str": "8:15",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=495s",
+    "texto": "Yo creo que es hitting."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 498.14,
+    "timestamp_str": "8:18",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=498s",
+    "texto": "creo que tiene plan de verdad."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 501.94,
+    "timestamp_str": "8:21",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=501s",
+    "texto": "Yo creo que tiene, pues creo que es un confintoque."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 506.78,
+    "timestamp_str": "8:26",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=506s",
+    "texto": "No, no, no, ni lepe tan poco tales consultores, por ejemplo."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 514.62,
+    "timestamp_str": "8:34",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=514s",
+    "texto": "Entonces vamos a ir a tantos consultores en este momento."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 521.42,
+    "timestamp_str": "8:41",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=521s",
+    "texto": "Ellos tienen un saldo de 3000 en la bolsa general y el plan actual como se"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 527.34,
+    "timestamp_str": "8:47",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=527s",
+    "texto": "ve acá, por ejemplo, el reporte me gates les cobre a 30 talentos."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 531.3,
+    "timestamp_str": "8:51",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=531s",
+    "texto": "Entonces el momento en que vamos a personas."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 538.54,
+    "timestamp_str": "8:58",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=538s",
+    "texto": "Y creo que no me es contando, mira."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 542.42,
+    "timestamp_str": "9:02",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=542s",
+    "texto": "Aquí en Tranche, es muy histórico."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 548.42,
+    "timestamp_str": "9:08",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=548s",
+    "texto": "Se lo han realizado activaciones."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 551.42,
+    "timestamp_str": "9:11",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=551s",
+    "texto": "Y la asignación que realizamos."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 553.5,
+    "timestamp_str": "9:13",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=553s",
+    "texto": "Pero si les les pones, por lo que le va a consabler."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 556.1,
+    "timestamp_str": "9:16",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=556s",
+    "texto": "Si, les cuenta ellos."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 558.34,
+    "timestamp_str": "9:18",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=558s",
+    "texto": "Y me te vas a buscar cárteles."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 560.98,
+    "timestamp_str": "9:20",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=560s",
+    "texto": "Ah, ok."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 562.3,
+    "timestamp_str": "9:22",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=562s",
+    "texto": "Entonces aquí en personas, entonces vamos a entrar a personas."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 565.94,
+    "timestamp_str": "9:25",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=565s",
+    "texto": "Vamos a ver, por ejemplo, a Jimi Niño."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 572.3,
+    "timestamp_str": "9:32",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=572s",
+    "texto": "Ellos ya tienen que informe."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 575.86,
+    "timestamp_str": "9:35",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=575s",
+    "texto": "Entonces vamos a quién ver informes, generar."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 579.74,
+    "timestamp_str": "9:39",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=579s",
+    "texto": "Y vamos a buscar el reporte me gates que recuerde en tenía un costo de 30 talentos."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 586.5,
+    "timestamp_str": "9:46",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=586s",
+    "texto": "Ah, no tiene puesto."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 610.24,
+    "timestamp_str": "10:10",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=610s",
+    "texto": "Ahí, vamos vergta."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 611.66,
+    "timestamp_str": "10:11",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=611s",
+    "texto": "Es flexibility."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 614.9,
+    "timestamp_str": "10:14",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=614s",
+    "texto": "Y acá, esto, oh."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 620.42,
+    "timestamp_str": "10:20",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=620s",
+    "texto": "Esto ha de experimento."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 635.62,
+    "timestamp_str": "10:35",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=635s",
+    "texto": "Esto decía."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 637.34,
+    "timestamp_str": "10:37",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=637s",
+    "texto": "Entonces lo hemosado pues adelante."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 638.78,
+    "timestamp_str": "10:38",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=638s",
+    "texto": "vamos a generar en un forme, vamos a sacar el reporte MikaTest, se leccionamos, ya aquí"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 645.18,
+    "timestamp_str": "10:45",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=645s",
+    "texto": "nos aparece el puesto para que hemos creado y la vamos a generar, nos va a generar aquí el"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 651.34,
+    "timestamp_str": "10:51",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=651s",
+    "texto": "reporte y nos va a salir una viso que dice que este reporte tiene un costo de 30 talentos,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 661.5,
+    "timestamp_str": "11:01",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=661s",
+    "texto": "aquí como pueden ver, esta transacción tiene un costo de 30 talentos, luego a que se"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 667.16,
+    "timestamp_str": "11:07",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=667s",
+    "texto": "genera ver reportes, este mismo reporte se puede volver a ver sin tener que cobrar talentos,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 672.52,
+    "timestamp_str": "11:12",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=672s",
+    "texto": "ya les voy a mostrar algo, dependiendo del plan que tenga cada cliente, puede que genera el"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 679.12,
+    "timestamp_str": "11:19",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=679s",
+    "texto": "mismo tipo de informe y no le va a cobrar talentos, entonces vamos a ver el ejemplo,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 684.84,
+    "timestamp_str": "11:24",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=684s",
+    "texto": "vamos a volver a generar acá, volver a ver el informe que ya generamos, ojo tiene que ser acá"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 690.48,
+    "timestamp_str": "11:30",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=690s",
+    "texto": "en ver el informe, porque si volvemos a generar un informe nos va a cobrar nuevamente,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 695.9,
+    "timestamp_str": "11:35",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=695s",
+    "texto": "pero aquí en el reporte obviamente ha perdido el tipo de plan que tenga, aquí como pueden"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 700.5,
+    "timestamp_str": "11:40",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=700s",
+    "texto": "ver esta transacción tiene un costo de 30 talentos, esto es un plano único de cobrado por una"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 705.66,
+    "timestamp_str": "11:45",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=705s",
+    "texto": "única vez el reporte generado, si se quiere generar uno nuevo, uno diferente, va a cobrar nuevamente,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 717.14,
+    "timestamp_str": "11:57",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=717s",
+    "texto": "entonces vamos a mirar acá en la parte de talentos, vamos a mirar aquí en el histórico,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 722.46,
+    "timestamp_str": "12:02",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=722s",
+    "texto": "ya nos aparece acá, que acabamos de generar un reporte, me gaste es para el señor Jimi Hernando"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 728.86,
+    "timestamp_str": "12:08",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=728s",
+    "texto": "niño, que tu un costo de 30 talentos y aquí en la bolsa como pueden ver, ya el cliente queda con"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 734.22,
+    "timestamp_str": "12:14",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=734s",
+    "texto": "270, también quedó registrada acá la parte de que rejeniramos el test y que tu un costo de"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 743.58,
+    "timestamp_str": "12:23",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=743s",
+    "texto": "0 pesos, 0 talentos, acá dentro de el salta ya vemos que nos va a quedar 270 y aquí en el"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 751.02,
+    "timestamp_str": "12:31",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=751s",
+    "texto": "consolidado parece que nosotros realizamos dos consultas que tuvieran un costo total de 30 talentos,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 762.22,
+    "timestamp_str": "12:42",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=762s",
+    "texto": "si por defecto siempre está seleccionando la fecha de 30 días durante 30 días, pero igual aquí"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 770.02,
+    "timestamp_str": "12:50",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=770s",
+    "texto": "se puede escoger durante que periodo queremos colocar y nos va a hacer el filtro, máximo tres meses,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 781.86,
+    "timestamp_str": "13:01",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=781s",
+    "texto": "y nos vamos a mostrar todo el histórico de esa empresa durante tres meses,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 792.7,
+    "timestamp_str": "13:12",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=792s",
+    "texto": "aquí siempre ya nos aparece el consumo de esa empresa durante esos 30 días,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 800.62,
+    "timestamp_str": "13:20",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=800s",
+    "texto": "hemos terminado la parte de talentos,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Talentos",
+    "url": "https://youtu.be/m4wIKc89XTA",
+    "timestamp_seg": 802.9,
+    "timestamp_str": "13:22",
+    "url_directa": "https://youtu.be/m4wIKc89XTA?t=802s",
+    "texto": "está"
+  }
+]

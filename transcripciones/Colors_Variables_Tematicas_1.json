@@ -1,0 +1,538 @@
+[
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 0.0,
+    "timestamp_str": "0:00",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=0s",
+    "texto": "Antes de comenzar o ver la funcionalidad de grupos de variables"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 15.9,
+    "timestamp_str": "0:15",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=15s",
+    "texto": "temáticas, en esa había de hacer una clara acción de negocio."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 20.74,
+    "timestamp_str": "0:20",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=20s",
+    "texto": "Entonces voy a tratar de explicar cómo se consiguió en su momento la variables temáticas."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 31.44,
+    "timestamp_str": "0:31",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=31s",
+    "texto": "Entonces, cuál concepto de variables temáticas."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 34.94,
+    "timestamp_str": "0:34",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=34s",
+    "texto": "Todo hace porque nosotros tenemos cuestionarios."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 41.14,
+    "timestamp_str": "0:41",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=41s",
+    "texto": "Y los cuestionarios tienen preguntas asociadas o tienen preguntas."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 46.74,
+    "timestamp_str": "0:46",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=46s",
+    "texto": "Pero ¿cuál o dónde está la complicación del negocio para que se guarde implementaba esta manera?"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 59.74,
+    "timestamp_str": "0:59",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=59s",
+    "texto": "Hay preguntas."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 64.74,
+    "timestamp_str": "1:04",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=64s",
+    "texto": "Los cuestionarios yo lo puedo agrupar en temas."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 68.74,
+    "timestamp_str": "1:08",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=68s",
+    "texto": "Y por cada tema, una pregunta puede estar asociado a más de un tema."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 74.74,
+    "timestamp_str": "1:14",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=74s",
+    "texto": "Es decir, aquí busquemos una flecha en esta una flecha."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 105.74,
+    "timestamp_str": "1:45",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=105s",
+    "texto": "¿Cómo consiguió o cómo idealizó de una manera tan dinámica que se pudiera crear todos los tipos de cuestionarios que se pudiera ser más generales de negocio?"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 118.74,
+    "timestamp_str": "1:58",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=118s",
+    "texto": "Entonces la idea es que un cuestionario tiene temas."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 124.74,
+    "timestamp_str": "2:04",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=124s",
+    "texto": "Y una pregunta puede estar en uno o más temas."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 135.74,
+    "timestamp_str": "2:15",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=135s",
+    "texto": "Una pregunta cuesta en uno o más temas."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 140.74,
+    "timestamp_str": "2:20",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=140s",
+    "texto": "Para poder a nivel de saber qué por tema."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 146.74,
+    "timestamp_str": "2:26",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=146s",
+    "texto": "Y bueno, y por tema yo le puedo dar un peso diferente a la pregunta."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 151.74,
+    "timestamp_str": "2:31",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=151s",
+    "texto": "Es decir, si estoy preguntando, se acordar un ejemplo."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 155.74,
+    "timestamp_str": "2:35",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=155s",
+    "texto": "¿De qué colore este carro?"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 159.74,
+    "timestamp_str": "2:39",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=159s",
+    "texto": "Para el tema, no sé, interpretación visual, yo le puedo dar un peso dependiendo la respuesta que me dé el candidato."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 165.74,
+    "timestamp_str": "2:45",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=165s",
+    "texto": "Pero para otro tema, no sé, procesamiento de inteligencia, estoy metando los titulos."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 173.74,
+    "timestamp_str": "2:53",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=173s",
+    "texto": "Si me contesta otro tipo de pregunta de poder, otro peso."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 177.74,
+    "timestamp_str": "2:57",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=177s",
+    "texto": "Entonces ese tipo de asociación hizo que ese tipo de cosas se pudiera hacer."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 183.74,
+    "timestamp_str": "3:03",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=183s",
+    "texto": "Entonces ese tipo de asociación hizo que se diseñara este modelo de variar este mático."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 189.74,
+    "timestamp_str": "3:09",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=189s",
+    "texto": "Entonces los temas lo llamamos."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 199.74,
+    "timestamp_str": "3:19",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=199s",
+    "texto": "Grupos temáticos."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 205.74,
+    "timestamp_str": "3:25",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=205s",
+    "texto": "Y cada grupo temático tiene asociado."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 209.74,
+    "timestamp_str": "3:29",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=209s",
+    "texto": "Variables temáticas."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 240.74,
+    "timestamp_str": "4:00",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=240s",
+    "texto": "Y los temas tienen valoros temáticas."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 245.74,
+    "timestamp_str": "4:05",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=245s",
+    "texto": "Y al final lo que se termina siendo estándar un peso a cada asociación de respuesta que este asociado a la pregunta sobre un grupo temático."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 254.74,
+    "timestamp_str": "4:14",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=254s",
+    "texto": "Entonces es decir,"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 258.74,
+    "timestamp_str": "4:18",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=258s",
+    "texto": "voy a dar un ejemplo aquí claro."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 262.74,
+    "timestamp_str": "4:22",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=262s",
+    "texto": "Tenemos el 10 cuando es un cuestionario 10."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 267.74,
+    "timestamp_str": "4:27",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=267s",
+    "texto": "Yo una pregunta."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 270.74,
+    "timestamp_str": "4:30",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=270s",
+    "texto": "¿Qué es el 10?"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 274.74,
+    "timestamp_str": "4:34",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=274s",
+    "texto": "¿Qué es el 10?"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 277.74,
+    "timestamp_str": "4:37",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=277s",
+    "texto": "¿Qué es el 10?"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 281.74,
+    "timestamp_str": "4:41",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=281s",
+    "texto": "El 10 cuando es un cuestionario 10."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 284.74,
+    "timestamp_str": "4:44",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=284s",
+    "texto": "Yo una pregunta."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 287.74,
+    "timestamp_str": "4:47",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=287s",
+    "texto": "¿Qué está asociado a varias grupos temáticos?"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 294.74,
+    "timestamp_str": "4:54",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=294s",
+    "texto": "Una pregunta."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 296.74,
+    "timestamp_str": "4:56",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=296s",
+    "texto": "Es decir, a varios temas."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 298.74,
+    "timestamp_str": "4:58",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=298s",
+    "texto": "Pero dependiendo de cómo responda en dicho tema,"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 300.74,
+    "timestamp_str": "5:00",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=300s",
+    "texto": "yo lo voy a dar un peso a esa respuesta."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 304.74,
+    "timestamp_str": "5:04",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=304s",
+    "texto": "Entonces."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 307.74,
+    "timestamp_str": "5:07",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=307s",
+    "texto": "Yo emite en un tema un grupo temático puede ser la de dentro del negocio."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 318.74,
+    "timestamp_str": "5:18",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=318s",
+    "texto": "Otro puede ser la de ahí."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 321.74,
+    "timestamp_str": "5:21",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=321s",
+    "texto": "Otro puede ser, no perdón."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 323.74,
+    "timestamp_str": "5:23",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=323s",
+    "texto": "Uno puede ser el 10."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 325.74,
+    "timestamp_str": "5:25",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=325s",
+    "texto": "Esa es un tema."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 327.74,
+    "timestamp_str": "5:27",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=327s",
+    "texto": "Y la variable estemática."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 331.74,
+    "timestamp_str": "5:31",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=331s",
+    "texto": "Y la variable estemática sería antes y ese de ISC."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 340.74,
+    "timestamp_str": "5:40",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=340s",
+    "texto": "Pero yo la pregunta uno se la pueda asociar a la variable estemática de la pregunta uno."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 348.74,
+    "timestamp_str": "5:48",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=348s",
+    "texto": "Entonces, la pueda asociar a la variable estemática y la pregunta uno se la pueda asociar a la variable estemática S."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 355.74,
+    "timestamp_str": "5:55",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=355s",
+    "texto": "Y dependiendo de lo que responda, así le voy a dar un peso para que después,"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 359.74,
+    "timestamp_str": "5:59",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=359s",
+    "texto": "a través de una tabla equivalencia, lo que nosotros llamamos,"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 362.74,
+    "timestamp_str": "6:02",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=362s",
+    "texto": "paremos generar un resultado."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 365.74,
+    "timestamp_str": "6:05",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=365s",
+    "texto": "Esto, así tratar de explicarlo, es complejo y nos ha costado,"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 371.74,
+    "timestamp_str": "6:11",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=371s",
+    "texto": "no solamente a nivel de negocio sino a nivel tecnológico y pre mental."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 376.74,
+    "timestamp_str": "6:16",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=376s",
+    "texto": "Entonces, una vez dado esta breve explicación,"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 380.74,
+    "timestamp_str": "6:20",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=380s",
+    "texto": "vamos a dar a la funcionalidad y vamos a ver cómo se ve esto ya aterrizado."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 385.74,
+    "timestamp_str": "6:25",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=385s",
+    "texto": "Entonces, no sé si tenga alguna pregunta referente hasta esta aplicación,"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 390.74,
+    "timestamp_str": "6:30",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=390s",
+    "texto": "donde está la tiderar en este momento."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 397.74,
+    "timestamp_str": "6:37",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=397s",
+    "texto": "Y no, por supuesto."
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 401.74,
+    "timestamp_str": "6:41",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=401s",
+    "texto": "¿Deable tienes alguna pregunta?"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 411.74,
+    "timestamp_str": "6:51",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=411s",
+    "texto": "Voy a detener el video para que se quede como una parte de la introductoria"
+  },
+  {
+    "video": "Colors_Variables_Tematicas_1",
+    "url": "https://youtu.be/EeUa5PPP6kg",
+    "timestamp_seg": 417.74,
+    "timestamp_str": "6:57",
+    "url_directa": "https://youtu.be/EeUa5PPP6kg?t=417s",
+    "texto": "y comença a la arena con una explicación funcional."
+  }
+]

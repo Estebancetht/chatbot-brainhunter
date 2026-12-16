@@ -1,0 +1,730 @@
+[
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 0.0,
+    "timestamp_str": "0:00",
+    "url_directa": "https://www.youtube.com/watch?t=0s",
+    "texto": "A nivel de base dato como se ve..."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 11.0,
+    "timestamp_str": "0:11",
+    "url_directa": "https://www.youtube.com/watch?t=11s",
+    "texto": "A nivel de base dato como se ve el modulo de cuestionarios."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 16.0,
+    "timestamp_str": "0:16",
+    "url_directa": "https://www.youtube.com/watch?t=16s",
+    "texto": "Entonces vamos a estar aquí a la base dato y lo realizamos."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 23.0,
+    "timestamp_str": "0:23",
+    "url_directa": "https://www.youtube.com/watch?t=23s",
+    "texto": "Nosotros manejamos un estándar que tiene Microsoft que es"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 29.0,
+    "timestamp_str": "0:29",
+    "url_directa": "https://www.youtube.com/watch?t=29s",
+    "texto": "Firscore. Firscore que es como primero código."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 35.0,
+    "timestamp_str": "0:35",
+    "url_directa": "https://www.youtube.com/watch?t=35s",
+    "texto": "Nosotros nos sentamos a diseñar como tal el modelo de base dato,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 40.0,
+    "timestamp_str": "0:40",
+    "url_directa": "https://www.youtube.com/watch?t=40s",
+    "texto": "sino que todo se hace a través del código y eso puede lograr M se aterrizar aquí en el motor de base dato que uno haya elegido."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 51.0,
+    "timestamp_str": "0:51",
+    "url_directa": "https://www.youtube.com/watch?t=51s",
+    "texto": "Entonces para el modulo, por cada modulo que nosotros tenemos,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 60.0,
+    "timestamp_str": "1:00",
+    "url_directa": "https://www.youtube.com/watch?t=60s",
+    "texto": "se maneja una no me inflatura dentro de la base de datos."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 66.0,
+    "timestamp_str": "1:06",
+    "url_directa": "https://www.youtube.com/watch?t=66s",
+    "texto": "Entonces para el modulo de cuestionarios, se crea unas tablas con el prefir cuestionar y yo les mencioné que este modulo"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 80.0,
+    "timestamp_str": "1:20",
+    "url_directa": "https://www.youtube.com/watch?t=80s",
+    "texto": "en realidad tenía tres tablas como tal."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 84.0,
+    "timestamp_str": "1:24",
+    "url_directa": "https://www.youtube.com/watch?t=84s",
+    "texto": "Porque los demás eran en un y no se convertían en un objeto en la base dato,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 91.0,
+    "timestamp_str": "1:31",
+    "url_directa": "https://www.youtube.com/watch?t=91s",
+    "texto": "sino que son más objetos en el código como tal y lo manejamos más como objeto de negocio."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 98.0,
+    "timestamp_str": "1:38",
+    "url_directa": "https://www.youtube.com/watch?t=98s",
+    "texto": "Por eso se tomó la decisión de que jugará en un,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 103.0,
+    "timestamp_str": "1:43",
+    "url_directa": "https://www.youtube.com/watch?t=103s",
+    "texto": "porque son estos negocios que no van a una vez ya se establezca,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 107.0,
+    "timestamp_str": "1:47",
+    "url_directa": "https://www.youtube.com/watch?t=107s",
+    "texto": "no van a cambiar de manera, no van a, el cambio es casi nulo a medida que se transcurre en la vida útil de este proyecto como tal o este producto."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 120.0,
+    "timestamp_str": "2:00",
+    "url_directa": "https://www.youtube.com/watch?t=120s",
+    "texto": "Entonces en cuestionario está la tabla principal que es cuestionario y pagar redundancia,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 132.0,
+    "timestamp_str": "2:12",
+    "url_directa": "https://www.youtube.com/watch?t=132s",
+    "texto": "donde lo que tenemos es los capos deitoría, un nombre, los parámetros que vimos dentro de la creación"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 143.0,
+    "timestamp_str": "2:23",
+    "url_directa": "https://www.youtube.com/watch?t=143s",
+    "texto": "y esto está asociado ahora último, se agregó que los cuestionarios podrían ser creados por los clientes."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 153.0,
+    "timestamp_str": "2:33",
+    "url_directa": "https://www.youtube.com/watch?t=153s",
+    "texto": "Entonces, bueno, en ese año anteriormente se veía que el cuestionario era transversal a toda la plataforma,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 160.0,
+    "timestamp_str": "2:40",
+    "url_directa": "https://www.youtube.com/watch?t=160s",
+    "texto": "por el tal se hizo una modificación para que también las empresas o el cliente final podían crear sus cuestionarios."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 167.0,
+    "timestamp_str": "2:47",
+    "url_directa": "https://www.youtube.com/watch?t=167s",
+    "texto": "Entonces por eso estamos, vemos que los cuestionarios están asociados a una compañía."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 172.0,
+    "timestamp_str": "2:52",
+    "url_directa": "https://www.youtube.com/watch?t=172s",
+    "texto": "Y si vemos cuestion, las preguntas están asociados cuestionarios,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 181.0,
+    "timestamp_str": "3:01",
+    "url_directa": "https://www.youtube.com/watch?t=181s",
+    "texto": "por aquí tenemos el cuestionario, y hay una tema de configuración que ya lo vimos en la parte funcional de el máximo nombre de preguntas,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 194.0,
+    "timestamp_str": "3:14",
+    "url_directa": "https://www.youtube.com/watch?t=194s",
+    "texto": "que si es obligatorio, que si es randomico, el máximo texto, el máximo del texto,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 206.0,
+    "timestamp_str": "3:26",
+    "url_directa": "https://www.youtube.com/watch?t=206s",
+    "texto": "entonces, todo ese parimentización, la guardamos dentro de cada pregunta,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 209.0,
+    "timestamp_str": "3:29",
+    "url_directa": "https://www.youtube.com/watch?t=209s",
+    "texto": "y de esa misma manera, una pregunta está asociada a una o más opcionales respuestas,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 216.0,
+    "timestamp_str": "3:36",
+    "url_directa": "https://www.youtube.com/watch?t=216s",
+    "texto": "y este es la estructura que manejamos."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 220.0,
+    "timestamp_str": "3:40",
+    "url_directa": "https://www.youtube.com/watch?t=220s",
+    "texto": "Le damos un orden a esa pregunta, una opción, y si esa pregunta necesita una imagen o está asociado una imagen,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 230.0,
+    "timestamp_str": "3:50",
+    "url_directa": "https://www.youtube.com/watch?t=230s",
+    "texto": "el caso que el tipo de preguntas hay más,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 233.0,
+    "timestamp_str": "3:53",
+    "url_directa": "https://www.youtube.com/watch?t=233s",
+    "texto": "y también esa opción de respuesta puede ser una columna."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 240.0,
+    "timestamp_str": "4:00",
+    "url_directa": "https://www.youtube.com/watch?t=240s",
+    "texto": "Entonces, las opciones respuestas están categorizadas, normales que serían como filas,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 248.0,
+    "timestamp_str": "4:08",
+    "url_directa": "https://www.youtube.com/watch?t=248s",
+    "texto": "y si es columna también se guarda como tipo de respuesta."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 254.0,
+    "timestamp_str": "4:14",
+    "url_directa": "https://www.youtube.com/watch?t=254s",
+    "texto": "Esto como podemos ver de manera visual entre el cual, el cuestionario y el elustro de una mejor panera."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 264.0,
+    "timestamp_str": "4:24",
+    "url_directa": "https://www.youtube.com/watch?t=264s",
+    "texto": "Entonces, miremos en un cuestionario de un cuestionario 10, por ejemplo, el 10 persona,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 278.0,
+    "timestamp_str": "4:38",
+    "url_directa": "https://www.youtube.com/watch?t=278s",
+    "texto": "voy a ingresar algunas de estas preguntas."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 282.0,
+    "timestamp_str": "4:42",
+    "url_directa": "https://www.youtube.com/watch?t=282s",
+    "texto": "Entonces, en este cuestionario, está mal cuestionario 10, en la pregunta 27,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 289.0,
+    "timestamp_str": "4:49",
+    "url_directa": "https://www.youtube.com/watch?t=289s",
+    "texto": "la pregunta en el cuestionario del enunciado de la pregunta es igual para todos ustedes se considera,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 297.0,
+    "timestamp_str": "4:57",
+    "url_directa": "https://www.youtube.com/watch?t=297s",
+    "texto": "y lo que cambia son los agentivos,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 301.0,
+    "timestamp_str": "5:01",
+    "url_directa": "https://www.youtube.com/watch?t=301s",
+    "texto": "el tipo de preguntas es un tipo de preguntas matriz,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 305.0,
+    "timestamp_str": "5:05",
+    "url_directa": "https://www.youtube.com/watch?t=305s",
+    "texto": "entonces, las respuestas se guardan como filas normales, como opciones respuestas normales,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 310.0,
+    "timestamp_str": "5:10",
+    "url_directa": "https://www.youtube.com/watch?t=310s",
+    "texto": "y las columnas también guardamos de esa manera,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 313.0,
+    "timestamp_str": "5:13",
+    "url_directa": "https://www.youtube.com/watch?t=313s",
+    "texto": "pero hay un parámetro que se llama es columna y la guardamos de estas formas."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 320.0,
+    "timestamp_str": "5:20",
+    "url_directa": "https://www.youtube.com/watch?t=320s",
+    "texto": "Entonces, así se visualiza de manera en la creación,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 324.0,
+    "timestamp_str": "5:24",
+    "url_directa": "https://www.youtube.com/watch?t=324s",
+    "texto": "y cómo lo vea al final un candidato,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 329.0,
+    "timestamp_str": "5:29",
+    "url_directa": "https://www.youtube.com/watch?t=329s",
+    "texto": "y hay que saber si es alguna activación, venir."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 347.0,
+    "timestamp_str": "5:47",
+    "url_directa": "https://www.youtube.com/watch?t=347s",
+    "texto": "No quiero activo cuestionario 10, esto a persona, entonces, vamos a dar..."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 360.0,
+    "timestamp_str": "6:00",
+    "url_directa": "https://www.youtube.com/watch?t=360s",
+    "texto": "En verdad, esta persona tiene un cuestionario 10, por ejemplo,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 369.0,
+    "timestamp_str": "6:09",
+    "url_directa": "https://www.youtube.com/watch?t=369s",
+    "texto": "a verlo."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 390.0,
+    "timestamp_str": "6:30",
+    "url_directa": "https://www.youtube.com/watch?t=390s",
+    "texto": "Entonces, ¿cómo lo ve el candidato?"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 394.0,
+    "timestamp_str": "6:34",
+    "url_directa": "https://www.youtube.com/watch?t=394s",
+    "texto": "Estas son las opciones respuestas, pero les dire en este tipo matriz, y les quiero decir dos preguntas."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 399.0,
+    "timestamp_str": "6:39",
+    "url_directa": "https://www.youtube.com/watch?t=399s",
+    "texto": "Entonces, al momento de la pregunta,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 402.0,
+    "timestamp_str": "6:42",
+    "url_directa": "https://www.youtube.com/watch?t=402s",
+    "texto": "el que se llama es el que se llama el candidato,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 406.0,
+    "timestamp_str": "6:46",
+    "url_directa": "https://www.youtube.com/watch?t=406s",
+    "texto": "y el que se llama el candidato,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 409.0,
+    "timestamp_str": "6:49",
+    "url_directa": "https://www.youtube.com/watch?t=409s",
+    "texto": "y el que se llama el candidato,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 411.0,
+    "timestamp_str": "6:51",
+    "url_directa": "https://www.youtube.com/watch?t=411s",
+    "texto": "y el que se llama el candidato,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 413.0,
+    "timestamp_str": "6:53",
+    "url_directa": "https://www.youtube.com/watch?t=413s",
+    "texto": "y el que se llama el candidato,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 416.0,
+    "timestamp_str": "6:56",
+    "url_directa": "https://www.youtube.com/watch?t=416s",
+    "texto": "y analyze su横eta dec employers para números y así diseñWorker,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 419.0,
+    "timestamp_str": "6:59",
+    "url_directa": "https://www.youtube.com/watch?t=419s",
+    "texto": "y unacceptableêtes para desconocernasvenCI Imob constructoren situaciones"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 423.0,
+    "timestamp_str": "7:03",
+    "url_directa": "https://www.youtube.com/watch?t=423s",
+    "texto": "appearedeciles comoộes,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 425.0,
+    "timestamp_str": "7:05",
+    "url_directa": "https://www.youtube.com/watch?t=425s",
+    "texto": "como controlas de la población y con todos los collapsed periodistas al mismo sitio,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 430.0,
+    "timestamp_str": "7:10",
+    "url_directa": "https://www.youtube.com/watch?t=430s",
+    "texto": "chos y Airlines library,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 437.0,
+    "timestamp_str": "7:17",
+    "url_directa": "https://www.youtube.com/watch?t=437s",
+    "texto": "que no es argumentistas y no savez,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 439.0,
+    "timestamp_str": "7:19",
+    "url_directa": "https://www.youtube.com/watch?t=439s",
+    "texto": "porque la pregunta esté muy beating paraை."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 442.0,
+    "timestamp_str": "7:22",
+    "url_directa": "https://www.youtube.com/watch?t=442s",
+    "texto": "No sé si exista otra pregunta acerca de cómo se construye el nivel de base atu"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 448.16,
+    "timestamp_str": "7:28",
+    "url_directa": "https://www.youtube.com/watch?t=448s",
+    "texto": "la... el modo de coccionario o..."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 451.36,
+    "timestamp_str": "7:31",
+    "url_directa": "https://www.youtube.com/watch?t=451s",
+    "texto": "lo dejamos hasta ahí."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 452.86,
+    "timestamp_str": "7:32",
+    "url_directa": "https://www.youtube.com/watch?t=452s",
+    "texto": "Bueno, si se han cuenta, por cada módulo existen unos modelos que son clases y esas"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 464.84,
+    "timestamp_str": "7:44",
+    "url_directa": "https://www.youtube.com/watch?t=464s",
+    "texto": "clases se cotenen con vertiendo en tablas dentro de mi... dentro de la base atu."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 469.52,
+    "timestamp_str": "7:49",
+    "url_directa": "https://www.youtube.com/watch?t=469s",
+    "texto": "Y por cada módulo se guarda el prefijo de ese módulo."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 474.92,
+    "timestamp_str": "7:54",
+    "url_directa": "https://www.youtube.com/watch?t=474s",
+    "texto": "Entonces por ejemplo, cuando estén todos los objetos, y todo a las clases definidas en"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 481.4,
+    "timestamp_str": "8:01",
+    "url_directa": "https://www.youtube.com/watch?t=481s",
+    "texto": "el módulo, queda con este prefijo, por, y el nombre de el objeto o la clase dentro de"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 489.12,
+    "timestamp_str": "8:09",
+    "url_directa": "https://www.youtube.com/watch?t=489s",
+    "texto": "ese módulo."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 490.12,
+    "timestamp_str": "8:10",
+    "url_directa": "https://www.youtube.com/watch?t=490s",
+    "texto": "Si estamos en Frage Huy, lo mismo si estamos en cualquier otro módulo, lo manejamos"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 496.04,
+    "timestamp_str": "8:16",
+    "url_directa": "https://www.youtube.com/watch?t=496s",
+    "texto": "de esa manera."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 503.04,
+    "timestamp_str": "8:23",
+    "url_directa": "https://www.youtube.com/watch?t=503s",
+    "texto": "Si se tuvo que crear un procedimiento armacenado, bueno, en realidad puedo crecer un"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 516.08,
+    "timestamp_str": "8:36",
+    "url_directa": "https://www.youtube.com/watch?t=516s",
+    "texto": "consistente en procedimiento armacenado si te sol funciones."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 522.6,
+    "timestamp_str": "8:42",
+    "url_directa": "https://www.youtube.com/watch?t=522s",
+    "texto": "Pero eso se hizo específicamente para un... para una solicitud, para un requerimiento"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 530.36,
+    "timestamp_str": "8:50",
+    "url_directa": "https://www.youtube.com/watch?t=530s",
+    "texto": "de negocio, porque se querían exportar gran desinformación de datos."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 536.56,
+    "timestamp_str": "8:56",
+    "url_directa": "https://www.youtube.com/watch?t=536s",
+    "texto": "Entonces no le quisimos dar ese peso a la lógica o de que ese volumen de información se"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 542.56,
+    "timestamp_str": "9:02",
+    "url_directa": "https://www.youtube.com/watch?t=542s",
+    "texto": "moviera de la base atu, lógica, entonces creamos funciones."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 547.8,
+    "timestamp_str": "9:07",
+    "url_directa": "https://www.youtube.com/watch?t=547s",
+    "texto": "Para verlas, vamos aquí, no sé si tenga una última versión de la base atu, donde"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 553.36,
+    "timestamp_str": "9:13",
+    "url_directa": "https://www.youtube.com/watch?t=553s",
+    "texto": "podamos verla."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 554.56,
+    "timestamp_str": "9:14",
+    "url_directa": "https://www.youtube.com/watch?t=554s",
+    "texto": "Ok, sí, entonces sea que está."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 560.68,
+    "timestamp_str": "9:20",
+    "url_directa": "https://www.youtube.com/watch?t=560s",
+    "texto": "Orita únicamente tenemos creados estos tres... estas tres... estas tres funciones."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 567.88,
+    "timestamp_str": "9:27",
+    "url_directa": "https://www.youtube.com/watch?t=567s",
+    "texto": "En podgrnos se manejan procedimiento armacenado, como en la mencionada se manejan son"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 571.52,
+    "timestamp_str": "9:31",
+    "url_directa": "https://www.youtube.com/watch?t=571s",
+    "texto": "funciones y tenemos estas tres funciones que nos hacen solamente es consultar y es"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 577.36,
+    "timestamp_str": "9:37",
+    "url_directa": "https://www.youtube.com/watch?t=577s",
+    "texto": "por esta información."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 579.84,
+    "timestamp_str": "9:39",
+    "url_directa": "https://www.youtube.com/watch?t=579s",
+    "texto": "De lógica de negocio, todo es a parte de la capital lógica de la capital lógica de nuestra"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 588.48,
+    "timestamp_str": "9:48",
+    "url_directa": "https://www.youtube.com/watch?t=588s",
+    "texto": "aplicación."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Administrador_Cuestionarios_2",
+    "url": "https://www.youtube.com/watch?v=A2Z-vLy2eRE",
+    "timestamp_seg": 589.48,
+    "timestamp_str": "9:49",
+    "url_directa": "https://www.youtube.com/watch?t=589s",
+    "texto": "Entonces, damos por terminado esta extensión del módulo de cuestionario."
+  }
+]

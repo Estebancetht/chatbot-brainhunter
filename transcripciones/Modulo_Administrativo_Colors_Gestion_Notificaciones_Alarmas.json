@@ -1,0 +1,314 @@
+[
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 0.0,
+    "timestamp_str": "0:00",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=0s",
+    "texto": "Bueno, en el Modulando Administrativo tenemos una funcionalidad que se llama gestión de notificaciones y alarmas."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 11.0,
+    "timestamp_str": "0:11",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=11s",
+    "texto": "Los usuarios que tienen acceso a estas configuraciones del Modulando Administrativo solamente son los usuarios master."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 20.0,
+    "timestamp_str": "0:20",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=20s",
+    "texto": "Vamos a ingresar a la opción de esta notificación de alarmas."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 24.0,
+    "timestamp_str": "0:24",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=24s",
+    "texto": "Aquí tenemos varias opciones."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 27.0,
+    "timestamp_str": "0:27",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=27s",
+    "texto": "Como este es su módulo, nos sirve para configurar las notificaciones según cómo lo desea el cliente."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 40.0,
+    "timestamp_str": "0:40",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=40s",
+    "texto": "La primera configuración que tenemos es notificaciones del diligenciamiento final del TES."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 46.0,
+    "timestamp_str": "0:46",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=46s",
+    "texto": "Esta notificación le llega al evaluador, es decir, a la persona que activa el candidato después de que el candidato termina de contestar"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 60.0,
+    "timestamp_str": "1:00",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=60s",
+    "texto": "o los cuestionarios que le programaron."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 63.0,
+    "timestamp_str": "1:03",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=63s",
+    "texto": "Entonces, como primera opción tenemos todas las variables que podemos utilizar en el mensaje que queremos personalizar."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 72.0,
+    "timestamp_str": "1:12",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=72s",
+    "texto": "Aquí tenemos los campos, entonces, primero tenemos el idioma, podemos seleccionar el idioma que deseamos, después tenemos el asunto del mensaje."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 85.0,
+    "timestamp_str": "1:25",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=85s",
+    "texto": "Aquí la plataforma tiene ya como prediseñadas todas las plantillas de cada una de estas notificaciones, pero el cliente lo puede configurar como lo desea."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 97.0,
+    "timestamp_str": "1:37",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=97s",
+    "texto": "Entonces, también pueden editar el asunto."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 100.0,
+    "timestamp_str": "1:40",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=100s",
+    "texto": "Aquí tenemos el cuerpo, el correo, tenemos el espacio para colocar todas las variables que deseamos."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 109.0,
+    "timestamp_str": "1:49",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=109s",
+    "texto": "En la parte de abajo tenemos también otro espacio que es para jugar con ese mensaje de texto."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 117.0,
+    "timestamp_str": "1:57",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=117s",
+    "texto": "En el momento no tenemos como esta función activa para los mensajes de texto, pero está el espacio para configurarlo cuando ya lo activamos."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 131.0,
+    "timestamp_str": "2:11",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=131s",
+    "texto": "Entonces, aquí vamos a jugar como pan estas variables para crear el cuerpo, el mensaje."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 137.0,
+    "timestamp_str": "2:17",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=137s",
+    "texto": "Entonces, aquí una de las variables que ya tenemos seleccionadas es como el pull name, que es el nombre de la persona,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 149.0,
+    "timestamp_str": "2:29",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=149s",
+    "texto": "y que en este caso, el nombre de los text que el candidato finalizó tenemos otra variable de acceso a la información de la persona, donde aquí hay un hipervinculo, el cual nos lleva a ver los datos de la persona."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 169.0,
+    "timestamp_str": "2:49",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=169s",
+    "texto": "En el final tenemos como la despedida del mensaje, saludos, equipos de AD, o podemos colocar saludos, equipos de fensa, aquí lo configuramos ya como el cliente lo desea."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 184.0,
+    "timestamp_str": "3:04",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=184s",
+    "texto": "Al finalizarlo, vamos a dar clic en la opción de guardar para que nos guarden los cambios."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 191.0,
+    "timestamp_str": "3:11",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=191s",
+    "texto": "Luego vamos a ver una segunda opción que es notificaciones de activación de text, la vamos a clicar en configurar."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 199.0,
+    "timestamp_str": "3:19",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=199s",
+    "texto": "Estos notificaciones le llegan al candidato cuando el activo an."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 205.0,
+    "timestamp_str": "3:25",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=205s",
+    "texto": "Uno o varios text, esto le llega al correo electrónico, entonces de igual forma tenemos todas las variables que podemos utilizar la configuración."
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 216.0,
+    "timestamp_str": "3:36",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=216s",
+    "texto": "El mensaje, podemos seleccionar el idioma, aquí podemos activar si el evaluador desea recibir una copia de la activación de los text, que le está programando al candidato, podemos modificar también el asunto del mensaje, aquí ya tenemos como unas variables ya como seleccionadas en la plantilla,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 244.0,
+    "timestamp_str": "4:04",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=244s",
+    "texto": "aquí tenemos hola, aquí colocamos el nombre, bueno, aquí está variable es para colocar el nombre del candidato, aquí nos muestra todos los textos que tenemos activos, tenemos un botón de ingresar, el cual ya tiene un hiper vínculo que nos lleva la plataforma, aquí también en este cuerpo al mensaje tenemos variables donde nos muestra el usuario, la contraseña,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 272.0,
+    "timestamp_str": "4:32",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=272s",
+    "texto": "nos dice el nombre el evaluador, el correo electrónico el evaluador, también tenemos el espacio para configurar el cuerpo al mensaje de esto, y por último le vamos a dar clic en guardar para que la plataforma les guarda los cambios,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 289.0,
+    "timestamp_str": "4:49",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=289s",
+    "texto": "tenemos una tercera opción que es notificaciones de agradecimiento por la participación, vamos a dar clic en configurar esta notificación le llega al candidato cuando ya termina de contestar los textos,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 303.0,
+    "timestamp_str": "5:03",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=303s",
+    "texto": "bueno entonces esta mensaje como lo venía diciendo le llega a esa el candidato, puede que termina de de laigenciar todos los textos, también pues lo podemos configurar, entonces tenemos todas las variables, tenemos para seleccionar el idioma, podemos configurar el asunto del correo,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 325.0,
+    "timestamp_str": "5:25",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=325s",
+    "texto": "aquí tenemos el espacio para el cuerpo del correo, entonces aquí colocamos los variables que deseamos, en el momento tenemos una variante que es el nombre de la persona, gracias por contestar los textos, la despedida saludo este equipo de teaceteo, o en el equipo de pensas, y tenemos el espacio para configurar el cuerpo del mensaje de esto,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 347.0,
+    "timestamp_str": "5:47",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=347s",
+    "texto": "luego la vamos a dar clic en guardar para que nos guarda los cambios, tenemos una cuarta opción que son notificaciones de recordatorio del de laigenciamiento del text, la música que configura, esta notificación es para enviar recomo un recordatorio a todos los candidatos que les hace falta por contestar los textos o que aún no han terminado,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 374.0,
+    "timestamp_str": "6:14",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=374s",
+    "texto": "entonces tenemos todas las variables, las cuales podemos utilizar, podemos seleccionar el idioma, la frecuencia, entonces inicialmente la plataforma envía un recordatorio cada vez que el evaluador lea clic en recordatorio el bien-viro, pero podemos configurar para que la plataforma envía un recordatorio, con las frecuencias ya sea diario, semanal comenzó,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 402.0,
+    "timestamp_str": "6:42",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=402s",
+    "texto": "podemos configurar el asunto, y aquí tenemos la opción para el cuerpo del correo, donde colocamos todas las variables, aquí por ejemplo tenemos hola, el nombre de la persona, le recordamos de invitación a eligenciar el con los text siguientes, aquí colocan la plataforma colocada en esta variable, el nombre de todos los text que las quedaron al candidato, tenemos el botón ingresar,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 431.0,
+    "timestamp_str": "7:11",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=431s",
+    "texto": "luego el recordar su usuario, contra la seña, el nombre de evaluador, el correo electrónico de evaluador, tenemos también el espacio para el cuerpo, el mensaje de texto para configurarlo, por último la vamos a arquirque en guardar para guardar los cambios,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 447.0,
+    "timestamp_str": "7:27",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=447s",
+    "texto": "y tenemos una quinta opción que es notificaciones de reportes resúmenes, le vamos a arquirque en configurar, entonces en esta organización tenemos todo desactivado, pero lo podemos activar, estas notificaciones le van a llegar y saludo su audio master,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 468.0,
+    "timestamp_str": "7:48",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=468s",
+    "texto": "entonces aquí tenemos reporte consumo, entonces podemos seleccionar la frecuencia, si queremos que no llegues a ese reporte consumo diario, se manaló mensual, aquí nos va a indicar cuantas personas activan, cuantas informes descargan,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 486.0,
+    "timestamp_str": "8:06",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=486s",
+    "texto": "tenemos un reporte pendiente esportiligenciar, también nos va a preguntar con qué frecuencia lo queremos, en este reporte nos indica los candidatos que están pendientes por dirigenciar cuestares,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 500.0,
+    "timestamp_str": "8:20",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=500s",
+    "texto": "tenemos un reporte de usuarios activos, entonces aquí en este reporte está en la instalación de la frecuencia, y nos va a indicar que usuarios están activos, que de usuarios están inactivos, cuantos usuarios hay,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 514.0,
+    "timestamp_str": "8:34",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=514s",
+    "texto": "y tenemos un reporte de estivaciones y licenciamientos, también nos va a indicar la frecuencia, si es diario se manal mensual, aquí seleccionamos según lo que deseamos, y nos va a indicar cuantas activaciones hicimos, cuantos y cuantos de licenciamientos se realizar,"
+  },
+  {
+    "video": "Modulo_Administrativo_Colors_Gestion_Notificaciones_Alarmas",
+    "url": "https://youtu.be/Tu1ccv6t07g",
+    "timestamp_seg": 535.0,
+    "timestamp_str": "8:55",
+    "url_directa": "https://youtu.be/Tu1ccv6t07g?t=535s",
+    "texto": "por último le damos click en guardar y hayas quedado activados todas las notificaciones, y así es como finalizamos toda la configuración del submodulo de gestión de notificaciones y alarmas de la plataforma,"
+  }
+]

@@ -1,0 +1,1754 @@
+[
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 0.0,
+    "timestamp_str": "0:00",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=0s",
+    "texto": "Bueno, para este video vamos a revisar la temática de la funcionalidad de usuarios."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 14.12,
+    "timestamp_str": "0:14",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=14s",
+    "texto": "Cada que aclarar que en la plataforma le jamos dos tipos de usuarios, pero lo categorizamos"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 25.96,
+    "timestamp_str": "0:25",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=25s",
+    "texto": "en dos grupos, en dos grandes grupos, que son usuarios de cliente y usuarios administradores."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 33.52,
+    "timestamp_str": "0:33",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=33s",
+    "texto": "Entonces, en video anterior vimos, ¿cuáles son los roles? ¿Cuáles son los grupos de usuarios?"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 42.4,
+    "timestamp_str": "0:42",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=42s",
+    "texto": "Y ahorita vamos a crear un usuario."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 44.96,
+    "timestamp_str": "0:44",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=44s",
+    "texto": "Entonces, para ello vamos a regresar a una organización."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 64.96,
+    "timestamp_str": "1:04",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=64s",
+    "texto": "Bueno, ¿cómo les comentaba ahí dos tipos o dos grupos de usuarios?"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 71.96,
+    "timestamp_str": "1:11",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=71s",
+    "texto": "Dos de clientes y usuarios administrativos."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 77.96,
+    "timestamp_str": "1:17",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=77s",
+    "texto": "Entonces, ¿cuál son los usuarios administrativos o los administradores?"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 81.96,
+    "timestamp_str": "1:21",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=81s",
+    "texto": "Son todos administradores para un concepto de negocio para identificar a todos los trabajadores"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 88.96,
+    "timestamp_str": "1:28",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=88s",
+    "texto": "que hacen parte de la compañía núcleo."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 93.96,
+    "timestamp_str": "1:33",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=93s",
+    "texto": "En este caso, aquí, en amestradores está agirente,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 98.96,
+    "timestamp_str": "1:38",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=98s",
+    "texto": "está agirente que es guanta y gómez, esta, las desarrolladores, como eso yo."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 109.96,
+    "timestamp_str": "1:49",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=109s",
+    "texto": "Y todos los que sean parte de la empresa Callet."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 116.96,
+    "timestamp_str": "1:56",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=116s",
+    "texto": "¿Cómo creamos un usuario administradador?"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 119.96,
+    "timestamp_str": "1:59",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=119s",
+    "texto": "Nos vamos a administradores para el negocio, lo terminó de esa manera administradores."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 125.96,
+    "timestamp_str": "2:05",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=125s",
+    "texto": "Le damos a crear y el mes solicita esta información."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 134.96,
+    "timestamp_str": "2:14",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=134s",
+    "texto": "Me dice, me pido un nombre, un apellido."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 146.96,
+    "timestamp_str": "2:26",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=146s",
+    "texto": "Un correo."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 155.96,
+    "timestamp_str": "2:35",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=155s",
+    "texto": "Con correo colocamos."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 158.96,
+    "timestamp_str": "2:38",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=158s",
+    "texto": "Me pide a qué grupo de lo que trabajamos el día a día, a qué grupo va a pertenecer."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 177.96,
+    "timestamp_str": "2:57",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=177s",
+    "texto": "Ya sabemos que los grupos, los que nos dan es permiso a las funcionalidades."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 184.96,
+    "timestamp_str": "3:04",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=184s",
+    "texto": "Debo elegir qué permiso, que en este caso vamos a elegir un des,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 190.96,
+    "timestamp_str": "3:10",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=190s",
+    "texto": "y después desarrollador, voy a colocar un."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 195.96,
+    "timestamp_str": "3:15",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=195s",
+    "texto": "El mes pide en qué nivel de jerarquía que también trabajamos ayer,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 200.96,
+    "timestamp_str": "3:20",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=200s",
+    "texto": "quiero que quede ese usuario."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 204.96,
+    "timestamp_str": "3:24",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=204s",
+    "texto": "Estamos tratando de usuarios administradores."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 207.96,
+    "timestamp_str": "3:27",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=207s",
+    "texto": "Entonces, si es nivel 6, es un usuario administrador."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 212.96,
+    "timestamp_str": "3:32",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=212s",
+    "texto": "Si lo vemos aquí en nuestro diagrama, estos triángulum, que me volvió trabajando."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 219.96,
+    "timestamp_str": "3:39",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=219s",
+    "texto": "Nivell 6 es el más alto, es nivel 1 acánde en esta gráfica."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 228.96,
+    "timestamp_str": "3:48",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=228s",
+    "texto": "Nivell 5 es un usuario núcleo, normalmente todos los usuarios administradores."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 236.96,
+    "timestamp_str": "3:56",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=236s",
+    "texto": "Lo colocamos como núcleo para no dar todo el poder a esos usuarios."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 241.96,
+    "timestamp_str": "4:01",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=241s",
+    "texto": "Nivell 4, que es una franquicia master, en otro vídeo,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 247.96,
+    "timestamp_str": "4:07",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=247s",
+    "texto": "pero hay que son franquicias, pero en realidad las franquicias son,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 251.96,
+    "timestamp_str": "4:11",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=251s",
+    "texto": "las franquicias master son, a clomeración en las franquicias."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 256.96,
+    "timestamp_str": "4:16",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=256s",
+    "texto": "Y tenemos hasta nivel de franquicias."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 259.96,
+    "timestamp_str": "4:19",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=259s",
+    "texto": "Estos dos niveles, como lo hemos representado, me damos un ejemplo aquí."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 270.96,
+    "timestamp_str": "4:30",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=270s",
+    "texto": "Me damos un ejemplo."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 272.96,
+    "timestamp_str": "4:32",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=272s",
+    "texto": "Esis tener franquicias master que como le mencionaba,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 275.96,
+    "timestamp_str": "4:35",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=275s",
+    "texto": "son la alomeración de franquicias."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 278.96,
+    "timestamp_str": "4:38",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=278s",
+    "texto": "Entonces, yo tengo, por ejemplo, la franquicia Brasil."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 282.96,
+    "timestamp_str": "4:42",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=282s",
+    "texto": "En Brasil, actualmente, solamente tenemos una franquicia,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 285.96,
+    "timestamp_str": "4:45",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=285s",
+    "texto": "tenemos la franquicia master Brasil."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 289.96,
+    "timestamp_str": "4:49",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=289s",
+    "texto": "Y en Brasil tenemos la franquicia San Paolo, solamente tenemos una."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 293.96,
+    "timestamp_str": "4:53",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=293s",
+    "texto": "En México, el pasado mismo, tenemos la franquicia master México,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 297.96,
+    "timestamp_str": "4:57",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=297s",
+    "texto": "pero solamente tenemos la franquicia de su vida de México."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 300.96,
+    "timestamp_str": "5:00",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=300s",
+    "texto": "En Estados Unidos, más adelante, vamos a tener franquicia a este o este,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 305.96,
+    "timestamp_str": "5:05",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=305s",
+    "texto": "de cómo le decía."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 308.96,
+    "timestamp_str": "5:08",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=308s",
+    "texto": "La franquicia master es la alomeración de franquicias."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 311.96,
+    "timestamp_str": "5:11",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=311s",
+    "texto": "Y las franquicias son las alomeraciones de grupos de,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 315.96,
+    "timestamp_str": "5:15",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=315s",
+    "texto": "de grupos de organizaciones."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 318.96,
+    "timestamp_str": "5:18",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=318s",
+    "texto": "Es decir, si estamos en Colombia, estamos en la franquicia master Colombia,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 322.96,
+    "timestamp_str": "5:22",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=322s",
+    "texto": "la franquicia Colombia y vemos que esa franquicia tiene muchos grupos de realizaciones."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 331.96,
+    "timestamp_str": "5:31",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=331s",
+    "texto": "Bueno, retomando otra vez a los que son usuarios."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 335.96,
+    "timestamp_str": "5:35",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=335s",
+    "texto": "Yo tengo que establecer, yo tengo que establecer en qué nivel voy a asignar el premiso a esa persona,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 342.96,
+    "timestamp_str": "5:42",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=342s",
+    "texto": "porque así en el nivel que le asine, él va a tener permisos de acceder a la información entre más alto este nivel,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 350.96,
+    "timestamp_str": "5:50",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=350s",
+    "texto": "va a hacer a toda la información de la compañía."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 355.96,
+    "timestamp_str": "5:55",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=355s",
+    "texto": "No sé si he sido claro hasta ahí, si tiene alguna pregunta o continúo."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 364.96,
+    "timestamp_str": "6:04",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=364s",
+    "texto": "No sé si he sido claro."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 377.96,
+    "timestamp_str": "6:17",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=377s",
+    "texto": "Uno de los usuarios solamente puede cambiar la jerarquía de hasta donde él,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 382.96,
+    "timestamp_str": "6:22",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=382s",
+    "texto": "de donde él sea."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 383.96,
+    "timestamp_str": "6:23",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=383s",
+    "texto": "Es decir, ahorita yo estoy auténticamente con un usuario, si este gármin,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 388.96,
+    "timestamp_str": "6:28",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=388s",
+    "texto": "estoy en un entorno de pruebas."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 391.96,
+    "timestamp_str": "6:31",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=391s",
+    "texto": "Y esto, serio, tiene el nivel más alto de la jerarquía."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 396.96,
+    "timestamp_str": "6:36",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=396s",
+    "texto": "Una vez he dicho eso, yo podría, como usuario,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 399.96,
+    "timestamp_str": "6:39",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=399s",
+    "texto": "desde la jerarquía que esté yo, puedo crear usuarios de mismas jerarquías y crear usuarios hacia abajo."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 405.96,
+    "timestamp_str": "6:45",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=405s",
+    "texto": "Pero nunca puedo crear usuarios sobre una jerarquía mayor a la que ya tengo asignada."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 410.96,
+    "timestamp_str": "6:50",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=410s",
+    "texto": "No sé si es claro."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 412.96,
+    "timestamp_str": "6:52",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=412s",
+    "texto": "Sí, podemos modificarle a un usuario."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 415.96,
+    "timestamp_str": "6:55",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=415s",
+    "texto": "Sí, podemos modificarle a un usuario."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 419.96,
+    "timestamp_str": "6:59",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=419s",
+    "texto": "Sí, sí, podemos modificarle."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 425.96,
+    "timestamp_str": "7:05",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=425s",
+    "texto": "Sí, para eso para responder tu pregunta, sí se puede."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 432.96,
+    "timestamp_str": "7:12",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=432s",
+    "texto": "Por ejemplo, yo a Jairos Reaño lo activé."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 438.96,
+    "timestamp_str": "7:18",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=438s",
+    "texto": "Tenemos acá en la Administradora."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 449.96,
+    "timestamp_str": "7:29",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=449s",
+    "texto": "Aquí, aquí."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 454.96,
+    "timestamp_str": "7:34",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=454s",
+    "texto": "A Jairos Reaño le voy a cambiar los permisos que la asignan en su momento."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 459.96,
+    "timestamp_str": "7:39",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=459s",
+    "texto": "Entonces, por ejemplo, yo, en su momento, le di un nivel de jerarquía núcleo,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 463.96,
+    "timestamp_str": "7:43",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=463s",
+    "texto": "pero ya yo no quiero que se manucle."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 465.96,
+    "timestamp_str": "7:45",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=465s",
+    "texto": "Entonces, lo desactivo y le activo otro tipo."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 468.96,
+    "timestamp_str": "7:48",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=468s",
+    "texto": "Entonces, cuando yo le voy a activar un tipo de facteza máster me pregunta,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 472.96,
+    "timestamp_str": "7:52",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=472s",
+    "texto": "¿a qué franquicia máster que la asignarlo?"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 475.96,
+    "timestamp_str": "7:55",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=475s",
+    "texto": "Entonces, aquí yo debo seleccionar qué tipo de facteza máster me va a asignar si es Colombia, etcétera."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 481.96,
+    "timestamp_str": "8:01",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=481s",
+    "texto": "O si va a seleccionar una franquicia también a qué franquicia va a pertenecer."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 488.96,
+    "timestamp_str": "8:08",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=488s",
+    "texto": "Sí, sí es claro hasta ahí."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 498.96,
+    "timestamp_str": "8:18",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=498s",
+    "texto": "No, lo que pasa es que un usuario..."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 502.96,
+    "timestamp_str": "8:22",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=502s",
+    "texto": "No, solamente si está nivel de franquicia máster solamente puede pertenecer a una franquicia máster."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 508.96,
+    "timestamp_str": "8:28",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=508s",
+    "texto": "Es decir, si estoy en nivel de franquicia máster solamente puede pertenecer a una franquicia máster."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 514.96,
+    "timestamp_str": "8:34",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=514s",
+    "texto": "Y debo a tener acceso de ese franquicia a la información de ahí hacia abajo."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 520.96,
+    "timestamp_str": "8:40",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=520s",
+    "texto": "Es decir, pertenezco Brasil va a tener permiso a todas las franquices que pertenezcan a la franquicia máster Brasil."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 528.96,
+    "timestamp_str": "8:48",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=528s",
+    "texto": "No voy a poder..."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 530.96,
+    "timestamp_str": "8:50",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=530s",
+    "texto": "No voy a poder tener acceso a la franquicia máster de Colombia o a alguna empresa que esté dentro de Colombia."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 536.96,
+    "timestamp_str": "8:56",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=536s",
+    "texto": "Solamente voy a estar en ese nivel pero también voy a estar asignado a una franquicia para acelerar la información."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 543.96,
+    "timestamp_str": "9:03",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=543s",
+    "texto": "Si estoy en el nivel de franquicia máster no puedo pertenecer a dos franquicias máster."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 549.96,
+    "timestamp_str": "9:09",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=549s",
+    "texto": "Para tener acceso a eso tengo que subir un nivel. Ya tendría que hacer un nivel núcleo, nivel 5."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 558.96,
+    "timestamp_str": "9:18",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=558s",
+    "texto": "Entiendo. Entonces bueno, a Jairito lo teníamos como nivel 5."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 567.96,
+    "timestamp_str": "9:27",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=567s",
+    "texto": "Entonces aquí lo vamos a dejar. No lo voy a modificar."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 571.96,
+    "timestamp_str": "9:31",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=571s",
+    "texto": "Hasta aquí hemos trabajado usuarios administradores."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 581.96,
+    "timestamp_str": "9:41",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=581s",
+    "texto": "Ahora vamos a trabajar usuarios clientes."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 587.96,
+    "timestamp_str": "9:47",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=587s",
+    "texto": "Entonces los usuarios clientes como ya hemos mirado en nuestro tíángulo solamente tendrían permiso para accederles de nivel 5 hacia abajo."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 607.96,
+    "timestamp_str": "10:07",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=607s",
+    "texto": "Entonces aquí hay que le voy a explicar algo porque en cliente manejamos dos tipos de usuario."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 616.96,
+    "timestamp_str": "10:16",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=616s",
+    "texto": "Uno que es el usuario máster, uno que es el usuario máster que es la persona que administra el grupo de compañías."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 628.96,
+    "timestamp_str": "10:28",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=628s",
+    "texto": "¿Qué es un grupo de compañía? Ejemplos, el grupo carbajal tiene, no sé, cinco o cuatro empresas."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 637.96,
+    "timestamp_str": "10:37",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=637s",
+    "texto": "Pero en realidad es un grupo económico que tiene el empresa en sectores diferentes."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 645.96,
+    "timestamp_str": "10:45",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=645s",
+    "texto": "Entonces ellos pueden contratar como grupo, contratando con nosotros como grupo en nuestra plataforma"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 654.96,
+    "timestamp_str": "10:54",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=654s",
+    "texto": "y hacer acuerdo de servicio por cada empresa de manera individual."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 658.96,
+    "timestamp_str": "10:58",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=658s",
+    "texto": "Pero va a existir un usuario máster que va a administrar la información de ese grupo de compañías."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 665.96,
+    "timestamp_str": "11:05",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=665s",
+    "texto": "Entonces como vemos eso, vamos a mirar cómo accedemos a un grupo a un usuario máster dentro de un grupo económico."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 676.96,
+    "timestamp_str": "11:16",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=676s",
+    "texto": "Entonces nos vamos aquí a grupo de gestión por empresas, seleccionamos la franquicia máster,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 683.96,
+    "timestamp_str": "11:23",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=683s",
+    "texto": "seleccionamos la franquicia como tal y buscamos la empresa, buscamos aquí tomas."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 694.96,
+    "timestamp_str": "11:34",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=694s",
+    "texto": "Entonces como le decía esto está organizado esta manera, grupo económico empresas."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 703.96,
+    "timestamp_str": "11:43",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=703s",
+    "texto": "Entonces aquí aparecen listadas en empresas."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 706.96,
+    "timestamp_str": "11:46",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=706s",
+    "texto": "Si yo quisiera crear una otra empresa a este grupo económico,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 711.96,
+    "timestamp_str": "11:51",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=711s",
+    "texto": "es solamente crear eso, vamos a ver en un vídeo más adelante."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 714.96,
+    "timestamp_str": "11:54",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=714s",
+    "texto": "Entonces no me voy a detener en esto."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 717.96,
+    "timestamp_str": "11:57",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=717s",
+    "texto": "Solamente voy a ir específicamente a decirles dónde se consultan los usuarios máster de los grupos económicos."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 724.96,
+    "timestamp_str": "12:04",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=724s",
+    "texto": "Este item corresponde a empresas y este item hacia arriba o el colorcito azul corresponde a grupos económicos."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 732.96,
+    "timestamp_str": "12:12",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=732s",
+    "texto": "Entonces ha sido al grupo económico."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 740.96,
+    "timestamp_str": "12:20",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=740s",
+    "texto": "Y en la parte arriba la misma navegación que le había comentado en otros vídeos."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 748.96,
+    "timestamp_str": "12:28",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=748s",
+    "texto": "Tenemos un tax donde tenemos una información general del modelo donde estamos cheviendo."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 754.96,
+    "timestamp_str": "12:34",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=754s",
+    "texto": "Y hay otros tap donde podemos acceder a otra información."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 759.96,
+    "timestamp_str": "12:39",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=759s",
+    "texto": "En este caso tenemos acorde de servicios, contactos y usuarios máster."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 763.96,
+    "timestamp_str": "12:43",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=763s",
+    "texto": "Entonces para esta organización tenemos que el usuario máster esta persona."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 771.96,
+    "timestamp_str": "12:51",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=771s",
+    "texto": "Ahora miremos que permiso tiene un usuario máster."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 776.96,
+    "timestamp_str": "12:56",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=776s",
+    "texto": "Bueno aquí solamente los usuarios máster solamente debemos asignar el nombre, el apellido y el correo."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 785.96,
+    "timestamp_str": "13:05",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=785s",
+    "texto": "Con eso ya queda con los permisos o defectos que tienen los usuarios máster para todos los grupos económicos."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 796.96,
+    "timestamp_str": "13:16",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=796s",
+    "texto": "Son los mismos permisos para todo el grupo económico."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 799.96,
+    "timestamp_str": "13:19",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=799s",
+    "texto": "Nos vamos a dar cuenta que ya cuando configuremos usuarios en nivel de uso, estoy hablando de usuarios clientes máster."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 810.96,
+    "timestamp_str": "13:30",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=810s",
+    "texto": "Cuando configuremos usuarios ya de clientes, vamos a ver que si podemos asignar grupos de usuarios y ahí le patávene y restringimos los permisos sobre esos usuarios clientes como tal."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 824.96,
+    "timestamp_str": "13:44",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=824s",
+    "texto": "Entonces recapitulando los usuarios máster son los usuarios que tienen permisos sobre el grupo económico."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 835.96,
+    "timestamp_str": "13:55",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=835s",
+    "texto": "Entonces para acceder a ellos vamos a Frank Isaac que queremos seleccionar, ejemplo la Frank Isaac máster México y vamos allá a Frank Isaac Ciudad del México."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 848.96,
+    "timestamp_str": "14:08",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=848s",
+    "texto": "Y accedemos al grupo económico, al grupo económico de esa compañía y ahí vemos los usuarios máster."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 860.96,
+    "timestamp_str": "14:20",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=860s",
+    "texto": "Los usuarios máster tienen unos permisos, tienen los permisos máximo que puede tener los usuarios como clientes."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 871.96,
+    "timestamp_str": "14:31",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=871s",
+    "texto": "Hasta aquí trabajo usuarios máster, con lo que me la pantalla."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 877.96,
+    "timestamp_str": "14:37",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=877s",
+    "texto": "Y ahora vamos a ver cómo se crean los usuarios clientes."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 884.96,
+    "timestamp_str": "14:44",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=884s",
+    "texto": "Hasta aquí hemos visto usuarios administradores que son aquellos que trabajan directamente con una compañía y hace directamente a contacto o a través de Frank Isaac."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 898.96,
+    "timestamp_str": "14:58",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=898s",
+    "texto": "Hemos mirado cuáles son los usuarios máster que pertenecen al grupo económico de esa empresa y ahora vamos a ver los usuarios clientes que pertenecen al cliente como tal."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 912.96,
+    "timestamp_str": "15:12",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=912s",
+    "texto": "Entonces vamos a estamos aquí ubicados en la empresa Tomas y vamos a revisar los usuarios que corresponden a esa compañía."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 925.96,
+    "timestamp_str": "15:25",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=925s",
+    "texto": "Entonces si nos damos cuenta que estamos ubicados en los usuarios que pertenecen al empresa Tomas."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 932.96,
+    "timestamp_str": "15:32",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=932s",
+    "texto": "¿Qué tenemos que tener en cuenta? Para esta para estas usuarios."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 942.96,
+    "timestamp_str": "15:42",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=942s",
+    "texto": "Aquí tenemos unas pestañas o unos hites que nos permiten editar esos usuarios."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 949.96,
+    "timestamp_str": "15:49",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=949s",
+    "texto": "Cuando yo le he dicho, yo le puedo editar los grupos, el grupo de usuarios en este caso esta empresa solamente tiene un solo grupo de usuarios."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 960.96,
+    "timestamp_str": "16:00",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=960s",
+    "texto": "Me voy a cambiar de empresa y buscar uno que tenga una empresa diferente."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 964.96,
+    "timestamp_str": "16:04",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=964s",
+    "texto": "Un grupo de usuarios o tenga más grupos de usuarios para ver el ejemplo, puedo archivar esos usuarios, puedo reenviar la invitación para que esa persona pueda acceder a la plataforma."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 982.96,
+    "timestamp_str": "16:22",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=982s",
+    "texto": "La plataforma anterior tenía un inconveniente que los clientes ya llegaron los correos."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 989.96,
+    "timestamp_str": "16:29",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=989s",
+    "texto": "Que ahí no le llegaron los correos, que ahí no le llegaron los correos."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 993.96,
+    "timestamp_str": "16:33",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=993s",
+    "texto": "Se dan cuenta que para esta para color se disumbe desarrollo o solicitaron que pudiéramos enviar todas las notificaciones,"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1002.96,
+    "timestamp_str": "16:42",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1002s",
+    "texto": "ya sea de invitaciones, activaciones, acuerdos de servicios, que se utuiera la opción de reenviar."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1009.96,
+    "timestamp_str": "16:49",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1009s",
+    "texto": "Por eso aquí tenemos este buscón de reenviar mensaje para que la persona pueda verificar si realmente le llegó o no le llegó."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1020.96,
+    "timestamp_str": "17:00",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1020s",
+    "texto": "Cuando esto garantizamos que si no le llega cuando queramos al usuario, tengamos la alternativa de activar de poder reenviar esa invitación."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1030.96,
+    "timestamp_str": "17:10",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1030s",
+    "texto": "Y adicionalmente también podemos convertir este usuario cliente a un usuario master."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1037.96,
+    "timestamp_str": "17:17",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1037s",
+    "texto": "Entonces le damos click aquí y aquí me pregunta ¿de ese a convertir a tal persona a usuario master?"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1044.96,
+    "timestamp_str": "17:24",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1044s",
+    "texto": "Entonces si le damos convertir ya pasaría a usuario master."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1049.96,
+    "timestamp_str": "17:29",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1049s",
+    "texto": "En este caso no lo voy a hacer. ¿Qué tenemos que tener en cuenta para crear un usuario?"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1056.96,
+    "timestamp_str": "17:36",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1056s",
+    "texto": "Su nombre, su apellido, un correo y el grupo."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1062.96,
+    "timestamp_str": "17:42",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1062s",
+    "texto": "Bueno, miremos otra empresa."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1065.96,
+    "timestamp_str": "17:45",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1065s",
+    "texto": "Esta empresa tiene varios grupos, varios grupos de usuarios."
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1087.96,
+    "timestamp_str": "18:07",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1087s",
+    "texto": "Y aquí podíamos elegir cuál es el grupo de usuarios que yo creo que pertenezca a esa persona"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1094.96,
+    "timestamp_str": "18:14",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1094s",
+    "texto": "Igual ya en algún momento yo le habría configurado que permiso poder tener ese grupo de usuarios"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1100.96,
+    "timestamp_str": "18:20",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1100s",
+    "texto": "Igual le agrego nombre y un correo"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1114.96,
+    "timestamp_str": "18:34",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1114s",
+    "texto": "Dentro de esta plataforma hay dos los usuarios que dan atados normalmente al correo que le sumen extremos"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1125.96,
+    "timestamp_str": "18:45",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1125s",
+    "texto": "Pero ahorita le voy a explicar qué no siempre es así"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1130.96,
+    "timestamp_str": "18:50",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1130s",
+    "texto": "Dejemos este tema aquí para usuarios clientes y para usuarios un momento voy a conectar el portátil"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1161.96,
+    "timestamp_str": "19:21",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1161s",
+    "texto": "Para usar los clientes y para usuarios"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1167.96,
+    "timestamp_str": "19:27",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1167s",
+    "texto": "Para usuarios amistadores para usar los clientes y para usuarios master cuando lo creamos van a quedar con el correo social"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1180.96,
+    "timestamp_str": "19:40",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1180s",
+    "texto": "En la plataforma anterior no se manejaba este estándar sino que se colocaba cuando lo estándar es que el usuario es el correo"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1193.96,
+    "timestamp_str": "19:53",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1193s",
+    "texto": "Eso no se me ha dado en la plataforma color sino que se le daba un username normal por el poder hacer seleccion 1"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1205.96,
+    "timestamp_str": "20:05",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1205s",
+    "texto": "Si era a banco de la república era a banco de la república 1, para el cual la república 2 era el estándar que se manejaba en la plataforma anterior"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1211.96,
+    "timestamp_str": "20:11",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1211s",
+    "texto": "Eso generó que cuando nosotros migraramos los usuarios de la plataforma anterior a esta que haran usuarios con esa estructura"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1219.96,
+    "timestamp_str": "20:19",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1219s",
+    "texto": "¿Dónde podemos ver eso? Vamos a mirar una empresa por eso se entrega"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1235.96,
+    "timestamp_str": "20:35",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1235s",
+    "texto": "Para hacerlo se entrega, estoy en clientes y en los clientes se entrega"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1246.96,
+    "timestamp_str": "20:46",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1246s",
+    "texto": "Ellos vienen con usuarios migrados de la plataforma anterior y si se dan cuenta el usuario no es un correo"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1258.96,
+    "timestamp_str": "20:58",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1258s",
+    "texto": "Si no es un nombre con un concepto como se manejaba el estándar en esa plataforma"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1264.96,
+    "timestamp_str": "21:04",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1264s",
+    "texto": "Entonces, mis usuarios o los usuarios que soporta la plataforma color puede ser por correos por el correo que se llama igual al correo o un nin-nane como tal"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1279.96,
+    "timestamp_str": "21:19",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1279s",
+    "texto": "Adicionalmente, hasta aquí he terminado usuarios clientes, tienen alguna pregunta"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1289.96,
+    "timestamp_str": "21:29",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1289s",
+    "texto": "Ahora voy a continuar por hay otros tipos de usuarios que son los candidatos, los candidatos también como lo ven aquí"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1309.96,
+    "timestamp_str": "21:49",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1309s",
+    "texto": "En la jeraquía también se convierte en usuarios pero tiene un nivel de permiso muy básico"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1318.96,
+    "timestamp_str": "21:58",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1318s",
+    "texto": "Cuando yo activo una persona, cuando yo activo una persona, yo tengo la opción"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1349.96,
+    "timestamp_str": "22:29",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1349s",
+    "texto": "Un modo de activación que puede ser por linke ni que para el negocio es que lo voy a activar con un correo"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1371.96,
+    "timestamp_str": "22:51",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1371s",
+    "texto": "El user name no va a ser igual al correo porque no necesariamente le voy a adicionar un correo"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1382.96,
+    "timestamp_str": "23:02",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1382s",
+    "texto": "Voy a hacer el ejemplo"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1391.96,
+    "timestamp_str": "23:11",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1391s",
+    "texto": "Lo voy a activar de manera directa y lo voy a decir que la tive un megateso"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1413.96,
+    "timestamp_str": "23:33",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1413s",
+    "texto": "Entonces, me creó un usuario, me creó una persona con un usuario y manejaste standard, la primera letra del nombre que yo le haya colocado punto el apellido y le genera una contra señal al editorial"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1437.96,
+    "timestamp_str": "23:57",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1437s",
+    "texto": "Mis candidatos también son usuarios de la plataforma y ellos pueden acceder o su usuario, esto lo recalco esto porque el negocio le ha sido complejo entender que el usuario no necesariamente es el correo"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1458.96,
+    "timestamp_str": "24:18",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1458s",
+    "texto": "¿Por qué le voy a mostrar por qué pasa eso?"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1465.96,
+    "timestamp_str": "24:25",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1465s",
+    "texto": "Cuando una persona no se sabe su contra señal, ella tiene que solicitar, olvido su contra señal y en el video su contra señal dice y grece su usuario o email"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1486.96,
+    "timestamp_str": "24:46",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1486s",
+    "texto": "Cuando sus usuarios no es un in-name, se confunde que eso correo por este mismo texto que definió el negocio y esto se ha presentado para confusión"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1517.96,
+    "timestamp_str": "25:17",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1517s",
+    "texto": "Hasta ahí, se erro el tema de usuarios, entonces recapitulando tenemos usuarios administradores, usuarios masters, usuarios clientes y usuarios candidatos"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1533.96,
+    "timestamp_str": "25:33",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1533s",
+    "texto": "Vale, vamos cuatro tipos de usuarios, ahora le voy a decir cómo desde la funcionalidad se activa y el permiso para que los usuarios puedan acceder a través del apell"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1547.96,
+    "timestamp_str": "25:47",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1547s",
+    "texto": "Los usuarios que tienen permiso para acceder a través del apell nos vamos a hasta la funcionalidad"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1561.96,
+    "timestamp_str": "26:01",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1561s",
+    "texto": "creenciar la adaptorización para apellas, entonces estos usuarios que me aparecen acá son los usuarios clientes, usuarios clientes, sólo mismo usuarios clientes"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1575.96,
+    "timestamp_str": "26:15",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1575s",
+    "texto": "Si se dan cuenta, aquí estoy en la empresa Colombia's Company y estos son mis usuarios, mis usuarios creados"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1582.96,
+    "timestamp_str": "26:22",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1582s",
+    "texto": "Para darles permiso a través del apell me voy a la funcionalidad creación creación creaciales por la utilición de apell"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1593.96,
+    "timestamp_str": "26:33",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1593s",
+    "texto": "Aquí le doy generar el sistema meso licita que ingrese la contraseña, la contraseña del usuario con que estoy auténtica para poder validar y darles permiso"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1614.96,
+    "timestamp_str": "26:54",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1614s",
+    "texto": "Aquí, más la contraseña, vamos a ver esta contraseña"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1620.96,
+    "timestamp_str": "27:00",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1620s",
+    "texto": "Me voy a cambiar a mi usuario porque este no me acordé la contraseña"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1681.96,
+    "timestamp_str": "28:01",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1681s",
+    "texto": "Como usuario, como usuario tiene permiso a mi restaurador"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1708.96,
+    "timestamp_str": "28:28",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1708s",
+    "texto": "No tengo permiso para editar, vamos a hacer ejercicio que me plantea ahorita Gabriel y me voy a cambiar los permiso que yo tenía asignado en mis usuarios"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1739.96,
+    "timestamp_str": "28:59",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1739s",
+    "texto": "Yo pertenejo al grupo a nuestra ore, me voy a cambiar a los permiso"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1745.96,
+    "timestamp_str": "29:05",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1745s",
+    "texto": "A grupo a mi para tener todos los permiso y poder acceder a la configuración de creación es por apell"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1775.96,
+    "timestamp_str": "29:35",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1775s",
+    "texto": "Voy a desablecer lo que hay para que pueda tomar los permiso"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1836.96,
+    "timestamp_str": "30:36",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1836s",
+    "texto": "Aquí ya estoy en la funcionalidad, me saco"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1843.96,
+    "timestamp_str": "30:43",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1843s",
+    "texto": "Aquí, ¿qué pasó aquí? Nosotros manejamos un tema de caché en la plataforma y el caché todavía está bien en mis permiso de antes de los días"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1858.96,
+    "timestamp_str": "30:58",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1858s",
+    "texto": "Para poder tener permiso a esos funcionalidad"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1864.96,
+    "timestamp_str": "31:04",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1864s",
+    "texto": "Por el momento voy a hacerlo por el tecnología"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1869.96,
+    "timestamp_str": "31:09",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1869s",
+    "texto": "Y yo, por aquí tengo la contraseña de ese usuario"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1900.96,
+    "timestamp_str": "31:40",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1900s",
+    "texto": "Entonces continuando con el ejercicio que le quería explicar aquí ya las inne permiso al usuario certificación"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1914.96,
+    "timestamp_str": "31:54",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1914s",
+    "texto": "Para que el se pueda conectar a través de nuestra API y él como les comentaba nosotros manejamos un el standard open-it para todo lo que es autenticación"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1928.96,
+    "timestamp_str": "32:08",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1928s",
+    "texto": "Una cosa es autenticación y otra cosa es autorización"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1934.96,
+    "timestamp_str": "32:14",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1934s",
+    "texto": "Entonces la persona cuando se lo vea está autenticada pero para hacer a la API les da una autorización y eso se lo damos a través de estos dos parámetros"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1944.96,
+    "timestamp_str": "32:24",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1944s",
+    "texto": "Un client, client y D que es como se va a identificar esto usuario a través de la API y una clave secreta"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1955.96,
+    "timestamp_str": "32:35",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1955s",
+    "texto": "Esta es la persona que la persona la copie porque solamente se derrira aquí y no se puede volver a consultar"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1960.96,
+    "timestamp_str": "32:40",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1960s",
+    "texto": "Como se dan cuenta, aquí en este mensaje de albertencia o este mensaje azul se dice por favor asegurarse de copiar el toque"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1970.96,
+    "timestamp_str": "32:50",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1970s",
+    "texto": "Ahora nuestro sistema no guarda y no va a ser posible volver a consultarlo"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1975.96,
+    "timestamp_str": "32:55",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1975s",
+    "texto": "Si no salimos, si no salimos aquí por el que la equivocación vamos a ver cuál era el 16"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1984.96,
+    "timestamp_str": "33:04",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1984s",
+    "texto": "Tenemos el client y D que no tenemos el password como tal la llave secreta en esa área volverá a regenerar"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 1992.96,
+    "timestamp_str": "33:12",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=1992s",
+    "texto": "Ese toque, entonces igual colocamos nuestro nuestra contraseña de usuario y aquí generamos las credenciales para la API"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 2008.96,
+    "timestamp_str": "33:28",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=2008s",
+    "texto": "Y hasta aquí hemos terminado la información de la funcionalidad o lo que abarca la gestión de usuarios"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 2024.96,
+    "timestamp_str": "33:44",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=2024s",
+    "texto": "No se si tengan alguna pregunta antes de terminar"
+  },
+  {
+    "video": "Colors_Usuarios",
+    "url": "https://youtu.be/Cx4ZCOGVjII",
+    "timestamp_seg": 2032.96,
+    "timestamp_str": "33:52",
+    "url_directa": "https://youtu.be/Cx4ZCOGVjII?t=2032s",
+    "texto": "Entonces, voy a detener el video, listo"
+  }
+]
